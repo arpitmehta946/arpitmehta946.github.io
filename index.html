@@ -649,7 +649,7 @@ document.addEventListener('selectstart',function(e){if(!ok(e.target.nodeType===1
         <h2 id="h-work">ChatGPT named only 1 of 6 Indian brands every time. Would yours make the cut?</h2>
         <p class="lead">Every week I test real Indian brands in public to answer one question: what decides who ChatGPT picks? Brand size, reviews, press, or your own website? I'm testing each one.</p>
         <div class="guess" data-guess>
-          <p>Guess first: how many of 34 Indian brands block ChatGPT from their website?</p>
+          <p>Guess, then see the answer: how many of 34 Indian brands block ChatGPT from their website?</p>
           <div class="opts" role="group" aria-label="Your guess">
             <button type="button" data-v="0" aria-pressed="false">0</button>
             <button type="button" data-v="1 to 5" aria-pressed="false">1–5</button>
@@ -666,9 +666,8 @@ document.addEventListener('selectstart',function(e){if(!ok(e.target.nodeType===1
       <div class="side glass tilt">
         <h3>Coming up on LinkedIn</h3>
         <ul class="upnext">
-          <li><time>24 Nov</time><span>Do Google rankings still matter for AI? For Google's own AI, yes: 48% vs 4.5% for ChatGPT.</span></li>
-          <li><time>26 Nov</time><span>I added one page to this site. Four days later, Google's AI was citing it.</span></li>
-          <li><time>3 Dec</time><span>Do Indian brands block ChatGPT? I read 34 robots.txt files.</span></li>
+          <li><time>8 Dec</time><span>I built a payroll app. Does AI recommend it? I asked 4 AI tools 46 times.</span></li>
+          <li><time>15 Dec</time><span>I added one page to this site. Four days later, Google's AI was citing it.</span></li>
           <li><time>Weekly</time><span>A new category tested. <a href="follow.html">Pick the next one</a></span></li>
         </ul>
       </div>
@@ -793,7 +792,8 @@ new IntersectionObserver(function(e){st.classList.toggle("show",!e[0].isIntersec
   document.querySelectorAll('[data-guess]').forEach(function(box){
     var btns=box.querySelectorAll('button'), out=box.querySelector('.locked');
     function show(v){btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.v===v?'true':'false')});
-      if(v){out.textContent='Locked in: '+v+'. The answer goes up on LinkedIn on 3 Dec. Come back and see if you were right.'}}
+      if(v){out.textContent='You guessed '+v+'. The answer: 0. Not one of 34 brands blocks ChatGPT. ';
+        var a=document.createElement('a');a.href='https://www.linkedin.com/feed/update/urn:li:activity:7534285484102131712/';a.rel='me';a.textContent='Read the post';out.appendChild(a)}}
     var saved=null; try{saved=localStorage.getItem(KEY)}catch(e){}
     if(saved) show(saved);
     btns.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.v); try{localStorage.setItem(KEY,b.dataset.v)}catch(e){}})});

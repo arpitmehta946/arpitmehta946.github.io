@@ -177,7 +177,7 @@ document.addEventListener('selectstart',function(e){if(!ok(e.target.nodeType===1
       <h2 id="h-tl">Every test makes the method sharper</h2>
       <p class="intro">Each one goes up on LinkedIn first. Follow along and you'll see the next result the day it lands.</p>
       <div class="guess" data-guess style="margin-bottom:22px">
-        <p>Guess first: how many of 34 Indian brands block ChatGPT from their website?</p>
+        <p>Guess, then see the answer: how many of 34 Indian brands block ChatGPT from their website?</p>
         <div class="opts" role="group" aria-label="Your guess">
           <button type="button" data-v="0" aria-pressed="false">0</button>
           <button type="button" data-v="1 to 5" aria-pressed="false">1–5</button>
@@ -187,7 +187,8 @@ document.addEventListener('selectstart',function(e){if(!ok(e.target.nodeType===1
         <p class="locked" aria-live="polite"></p>
       </div>
       <ol class="tl">
-        <li class="next"><time>3 Dec 2026</time><b>Do Indian brands block ChatGPT?</b><span>I read the robots.txt files of 34 brands. Make your guess above, then see the answer.</span></li>
+        <li class="next"><time>8 Dec 2026</time><b>I built a payroll app. Does AI recommend it?</b><span>TheParmaWay case study #1: I asked ChatGPT, Gemini, Perplexity and Google AI Mode 46 times. Results on LinkedIn on 8 Dec.</span></li>
+        <li><time>3 Dec 2026</time><b>0 of 34 Indian brands block ChatGPT</b><span>10 name ChatGPT's bots in their robots.txt and let them in. For these brands, access isn't the problem. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7534285484102131712/" rel="me">Read the post</a></span></li>
         <li class="next"><time>26 Nov 2026</time><b>One new page, four days, cited by Google's AI.</b><span>The About page I added on 18 Nov was in Google AI Mode's sources by 22 Nov. <a href="./#h-id">See the retest</a></span></li>
         <li class="next"><time>20 Nov 2026</time><b>AI mixed me up with another person. Fixing it worked, slowly.</b><span>Retested 16 and 18 Nov: all 4 AI tools now find me, 3 of 3. <a href="./#h-id">See the before and after</a></span></li>
         <li><time>12 Nov 2026</time><b>6 Indian brands, two AI tools</b><span>Perplexity named 5 of 6 every time. ChatGPT, 1 of 6. <a href="lab/6-brands-chatgpt-vs-perplexity.html">See the results</a></span></li>
@@ -242,7 +243,8 @@ document.addEventListener('selectstart',function(e){if(!ok(e.target.nodeType===1
   document.querySelectorAll('[data-guess]').forEach(function(box){
     var btns=box.querySelectorAll('button'), out=box.querySelector('.locked');
     function show(v){btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.v===v?'true':'false')});
-      if(v){out.textContent='Locked in: '+v+'. The answer goes up on LinkedIn on 3 Dec. Come back and see if you were right.'}}
+      if(v){out.textContent='You guessed '+v+'. The answer: 0. Not one of 34 brands blocks ChatGPT. ';
+        var a=document.createElement('a');a.href='https://www.linkedin.com/feed/update/urn:li:activity:7534285484102131712/';a.rel='me';a.textContent='Read the post';out.appendChild(a)}}
     var saved=null; try{saved=localStorage.getItem(KEY)}catch(e){}
     if(saved) show(saved);
     btns.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.v); try{localStorage.setItem(KEY,b.dataset.v)}catch(e){}})});
