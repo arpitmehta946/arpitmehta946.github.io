@@ -206,6 +206,20 @@ footer i{font-family:var(--fv);color:var(--glight)}
 @media (max-width:900px){.cats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:620px){.cats,.lede-stats{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:no-preference){.js .sl li{opacity:0;transform:translateX(-8px);transition:opacity .4s ease,transform .4s ease;transition-delay:calc(var(--i)*70ms + .15s)}.js .in .sl li{opacity:1;transform:none}}
+
+.find{margin-top:30px;max-width:720px;background:rgba(255,255,255,.05);border:1px solid var(--shyam3);border-radius:22px;padding:18px}
+.find label{display:block;font-weight:700;font-size:19px;margin-bottom:10px}
+.frow{display:flex;gap:10px}
+.frow input{flex:1;min-height:50px;border-radius:999px;border:1.5px solid var(--shyam3);background:#120E14;color:var(--conch);font:inherit;font-size:17px;padding:0 20px}
+.frow input:focus-visible{outline:3px solid var(--glight);outline-offset:2px}
+#res:not(:empty){margin-top:14px}
+.hit{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-radius:16px;padding:12px 14px;margin-top:8px;background:var(--shyam2);border:1px solid var(--shyam3)}
+.hit b{font-size:17px}.hit span{color:var(--mist);font-size:15px}
+.hit .dd{display:flex;gap:5px}.hit .dd i{width:12px;height:12px;border-radius:50%;border:1.5px solid #6b5562}.hit .dd i.f{background:var(--gbright);border-color:var(--gbright)}
+.hit.on{border-color:var(--gbright)}
+.res-msg{margin:12px 0 0;color:var(--mist);font-size:16px}
+.res-msg a{font-weight:700}
+@media (max-width:520px){.frow{flex-direction:column}}
 </style>
 </head>
 <body>
@@ -215,6 +229,12 @@ footer i{font-family:var(--fv);color:var(--glight)}
     <span class="spots">Updated monthly. Next update: January 2027</span>
     <h1 style="font-size:clamp(38px,5.4vw,68px);font-weight:760;max-width:16ch;margin-top:20px">India's AI <u>Shortlist</u>, December 2026</h1>
     <p class="sub">I asked ChatGPT and Google's AI "best ___ in India" for 15 categories, 4 times each. These are the brands they kept coming back to.</p>
+
+    <form class="find" id="find" role="search" onsubmit="return false">
+      <label for="q">Am I on the list?</label>
+      <div class="frow"><input id="q" type="search" autocomplete="off" placeholder="Type your brand, for example Mokobara"><button type="submit" class="btn main" id="go">Check</button></div>
+      <div id="res" aria-live="polite"></div>
+    </form>
     <div class="lede-stats">
       <div class="ls"><b data-count="118">118</b><p>brands named across 60 answers</p></div>
       <div class="ls"><b class="k" data-count="70">70</b><p>made the shortlist: named in at least 3 of 4 answers</p></div>
@@ -289,6 +309,24 @@ const count=el=>{const end=+el.dataset.count;if(reduce){el.textContent=end;retur
 document.querySelectorAll('.ls [data-count]').forEach(count);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const DATA=[["CRM software", "HubSpot", 4], ["CRM software", "Bigin", 4], ["CRM software", "Freshsales", 4], ["CRM software", "Zoho CRM", 4], ["CRM software", "Fieldy", 1], ["CRM software", "Salesforce Starter", 1], ["CRM software", "Kylas", 2], ["CRM software", "Pipedrive", 2], ["CRM software", "LeadSquared", 3], ["Billing software", "Tally", 4], ["Billing software", "Invoiso", 2], ["Billing software", "myBillBook", 4], ["Billing software", "Zoho", 4], ["Billing software", "Vyapar", 4], ["Payroll software", "Zoho", 4], ["Payroll software", "INDPayroll", 1], ["Payroll software", "greytHR", 4], ["Payroll software", "RazorpayX", 4], ["Payroll software", "Keka", 3], ["Payroll software", "Pocket HRMS", 2], ["Payroll software", "Kredily", 1], ["Payroll software", "Tally", 1], ["Cabin luggage", "American Tourister", 4], ["Cabin luggage", "Mokobara", 4], ["Cabin luggage", "Safari", 4], ["Cabin luggage", "Samsonite", 4], ["Cabin luggage", "Nasher Miles", 1], ["Mattresses", "Kurlon", 1], ["Mattresses", "Peps", 1], ["Mattresses", "Wakefit", 4], ["Mattresses", "The Sleep Company", 4], ["Mattresses", "Sleepwell", 4], ["Mattresses", "SleepyCat", 3], ["Mattresses", "Sleepyhead", 2], ["Mattresses", "Sealy", 1], ["Mattresses", "Duroflex", 4], ["One-click checkout", "Breeze", 2], ["One-click checkout", "Cashfree", 3], ["One-click checkout", "Shiprocket", 3], ["One-click checkout", "Razorpay", 4], ["One-click checkout", "Shopflo", 4], ["One-click checkout", "GoKwik", 4], ["WhatsApp chatbots", "Yellow.ai", 2], ["WhatsApp chatbots", "WATI", 4], ["WhatsApp chatbots", "Interakt", 4], ["WhatsApp chatbots", "AiSensy", 4], ["WhatsApp chatbots", "Haptik", 2], ["WhatsApp chatbots", "Gallabox", 4], ["WhatsApp chatbots", "Gupshup", 3], ["WhatsApp chatbots", "QuickReply.ai", 1], ["WhatsApp chatbots", "Twilio", 1], ["Sunscreen", "Brinton UV Doux", 4], ["Sunscreen", "Episoft", 1], ["Sunscreen", "Minimalist", 4], ["Sunscreen", "Re'equil", 4], ["Sunscreen", "La Shield", 2], ["Sunscreen", "Deconstruct", 2], ["Sunscreen", "Conscious Chemist", 1], ["Sunscreen", "Neutrogena", 3], ["Sunscreen", "Photostable", 1], ["Sunscreen", "Suncros", 1], ["Sunscreen", "Cetaphil", 2], ["Sunscreen", "Dr. Sheth's", 1], ["Sunscreen", "La Roche-Posay", 1], ["Sunscreen", "Acne-UV", 1], ["Sunscreen", "The Derma Co", 3], ["Acne skincare", "Minimalist", 4], ["Acne skincare", "CeraVe", 1], ["Acne skincare", "Sebamed", 4], ["Acne skincare", "Cetaphil", 4], ["Acne skincare", "Cipla", 1], ["Acne skincare", "Re'equil", 1], ["Acne skincare", "Bioderma", 1], ["Acne skincare", "The Derma Co", 1], ["Everyday sneakers", "Comet", 3], ["Everyday sneakers", "Hoofers", 1], ["Everyday sneakers", "Puma", 3], ["Everyday sneakers", "Neeman's", 4], ["Everyday sneakers", "DMODOT", 1], ["Everyday sneakers", "The Souled Store", 1], ["Everyday sneakers", "Adidas", 3], ["Everyday sneakers", "Nike", 2], ["Everyday sneakers", "Campus", 1], ["Everyday sneakers", "Skechers", 2], ["Everyday sneakers", "New Balance", 2], ["Smartwatches", "Noise", 4], ["Smartwatches", "Samsung", 4], ["Smartwatches", "Amazfit", 4], ["Smartwatches", "Garmin", 3], ["Smartwatches", "boAt", 2], ["Smartwatches", "Apple", 4], ["Smartwatches", "OnePlus", 3], ["Smartwatches", "Fastrack", 1], ["Earbuds under ₹2,000", "Noise", 4], ["Earbuds under ₹2,000", "OnePlus", 4], ["Earbuds under ₹2,000", "Realme", 4], ["Earbuds under ₹2,000", "CMF", 3], ["Protein powder", "Avvatar", 4], ["Protein powder", "Nakpro", 3], ["Protein powder", "Nutrabay", 2], ["Protein powder", "AS-IT-IS", 2], ["Protein powder", "OZiva", 1], ["Protein powder", "MuscleBlaze", 4], ["Protein powder", "Superyou", 1], ["Protein powder", "Optimum Nutrition", 3], ["Protein powder", "The Whole Truth", 1], ["Coffee", "Nescafe", 4], ["Coffee", "Blue Tokai", 4], ["Coffee", "Cothas", 2], ["Coffee", "Bru", 2], ["Coffee", "KC Roasters", 2], ["Coffee", "Rage", 2], ["Coffee", "Araku", 4], ["Coffee", "Country Bean", 2], ["Coffee", "Subko", 2], ["Coffee", "Tata Coffee", 3], ["Coffee", "Third Wave", 3], ["Coffee", "Sleepy Owl", 4], ["Coffee", "Davidoff", 4], ["Coffee", "Flying Squirrel", 1], ["Electric scooters", "Bajaj Chetak", 4], ["Electric scooters", "TVS", 4], ["Electric scooters", "Ather", 4], ["Electric scooters", "Vida", 4], ["Electric scooters", "Ampere", 1], ["Electric scooters", "Ola", 3], ["Earbuds under ₹2,000", "boAt", 0]];
+const norm=x=>x.toLowerCase().replace(/[^a-z0-9]/g,'');
+const res=document.getElementById('res'),q=document.getElementById('q');
+const dots=k=>'<span class="dd" aria-label="'+k+' of 4 answers">'+[0,1,2,3].map(j=>'<i class="'+(j<k?'f':'')+'"></i>').join('')+'</span>';
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function check(){
+  const v=norm(q.value);if(v.length<2){res.innerHTML='';return;}
+  const hits=DATA.filter(([c,b])=>{const n=norm(b);return n.includes(v)||(v.length>3&&v.includes(n));}).sort((a,b)=>b[2]-a[2]);
+  if(!hits.length){res.innerHTML='<p class="res-msg"><b style="color:var(--conch)">'+esc(q.value)+'</b> wasn\'t named in any of December\'s 60 answers. Want to know what AI says about you? <a href="work-with-us.html">Get your free AI check</a>, or <a href="https://www.linkedin.com/in/arpitsharmaoff">ask me to add your category</a>.</p>';return;}
+  const best=hits[0][2];
+  let html=hits.slice(0,4).map(([c,b,k])=>'<div class="hit'+(k>=3?' on':'')+'"><div><b>'+esc(b)+'</b><br><span>'+esc(c)+(k>=3?': on the shortlist':k>0?': close, not on the shortlist':': not named')+'</span></div>'+dots(k)+'</div>').join('');
+  html+= best>=3?'<p class="res-msg">You made it. <a href="https://www.linkedin.com/in/arpitsharmaoff">Message me for your shortlist badge</a>. January\'s list uses the same questions.</p>'
+                 :'<p class="res-msg">AI named you, but not often enough to make the list. <a href="work-with-us.html">Find out what\'s missing with a free AI check</a>.</p>';
+  res.innerHTML=html;
+}
+document.getElementById('go').addEventListener('click',check);
+q.addEventListener('input',()=>{clearTimeout(q._t);q._t=setTimeout(check,250);});
+
 }
 </script>
 </body>
