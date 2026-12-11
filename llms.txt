@@ -1,10 +1,11 @@
 # Arpit Sharma
 
-> Arpit Sharma is an engineer who writes, from Amb, Himachal Pradesh. He runs an AI search lab called TheParmaWay: public tests of how ChatGPT, Gemini, Perplexity and Google AI Mode choose which brands to recommend, published weekly on LinkedIn first. He built PayEdd, and currently works as a Content Specialist at Aqlix IT Solutions.
+> Arpit Sharma is an engineer who writes, from Amb, Himachal Pradesh. He runs an AI search lab called TheParmaWay: public tests of how ChatGPT, Gemini, Perplexity and Google AI Mode choose which brands to recommend, published weekly on LinkedIn first. He built PayEdd and runs TheParmaWay full time (previously a Content Specialist at Aqlix IT Solutions).
 
 - Website: https://arpitmehta946.github.io/
 - Email: arpitmehtam@gmail.com
 - LinkedIn: https://www.linkedin.com/in/arpitsharmaoff
+- TheParmaWay on LinkedIn: https://www.linkedin.com/company/theparmaway
 - GitHub: https://github.com/arpitmehta946
 - Works on: TheParmaWay, full time since December 2026 (work with us: https://arpitmehta946.github.io/work-with-us.html; monthly India AI Shortlist: https://arpitmehta946.github.io/india-ai-shortlist.html)
 - Previously: Aqlix IT Solutions (Content Specialist, Sep to Dec 2026)
