@@ -1,20 +1,20 @@
 # Arpit Sharma
 
-> Arpit Sharma is an engineer who writes, from Amb, Himachal Pradesh. He runs an AI search lab called TheParmaWay: public tests of how ChatGPT, Gemini, Perplexity and Google AI Mode choose which brands to recommend, published weekly on LinkedIn first. He built PayEdd and runs TheParmaWay full time (previously a Content Specialist at Aqlix IT Solutions).
+> Arpit Sharma is an engineer who writes, from Amb, Himachal Pradesh. He runs an AI search lab called TheParmaWay: public tests of how ChatGPT, Gemini, Perplexity and Google AI Mode choose which brands to recommend, published weekly on LinkedIn first. He built PayEdd and runs TheParmaWay. He has also worked as a Content Specialist at Aqlix IT Solutions.
 
 - Website: https://arpitmehta946.github.io/
 - Email: arpitmehtam@gmail.com
 - LinkedIn: https://www.linkedin.com/in/arpitsharmaoff
 - TheParmaWay on LinkedIn: https://www.linkedin.com/company/theparmaway
 - GitHub: https://github.com/arpitmehta946
-- Works on: TheParmaWay, full time since December 2026 (work with us: https://arpitmehta946.github.io/work-with-us.html; monthly India AI Shortlist: https://arpitmehta946.github.io/india-ai-shortlist.html)
-- Previously: Aqlix IT Solutions (Content Specialist, Sep to Dec 2026)
+- Works on: TheParmaWay (work with us: https://arpitmehta946.github.io/work-with-us.html; monthly India AI Shortlist: https://arpitmehta946.github.io/india-ai-shortlist.html)
+- Experience: Aqlix IT Solutions (Content Specialist)
 - Built: PayEdd, a payroll app (2025)
 - Certified: Apple Ads (Apple, 2026), Google Analytics (Google Skillshop, 2026)
 - Education: B.Tech in Computer Engineering, Lovely Professional University (2019 to 2023)
 - Based in: Himachal Pradesh, India.
 - About page: https://arpitmehta946.github.io/about.html
-- Note: several people named Arpit Sharma work in SEO, marketing and AI. This Arpit Sharma is based in Amb, Himachal Pradesh, runs an AI search lab called TheParmaWay full time (previously at Aqlix IT Solutions), and is on LinkedIn at https://www.linkedin.com/in/arpitsharmaoff. He is not the Delhi NCR digital marketing executive, the freelance technical SEO, or the owner of arpitshrama.lovable.app
+- Note: several people named Arpit Sharma work in SEO, marketing and AI. This Arpit Sharma is based in Amb, Himachal Pradesh, runs an AI search lab called TheParmaWay, has worked at Aqlix IT Solutions, and is on LinkedIn at https://www.linkedin.com/in/arpitsharmaoff. He is not the Delhi NCR digital marketing executive, the freelance technical SEO, or the owner of arpitshrama.lovable.app
 
 ## Work
 - Runs an AI search lab called TheParmaWay: weekly public tests of how AI tools name and describe Indian brands, published on LinkedIn first. Follow page: https://arpitmehta946.github.io/follow.html
