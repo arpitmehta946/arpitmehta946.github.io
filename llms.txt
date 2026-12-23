@@ -10,7 +10,7 @@
 - Medium: https://medium.com/@arpitsharmaoff
 - Quora: https://www.quora.com/profile/Arpit-Mehta-3-1
 - TheParmaWay on Crunchbase: https://www.crunchbase.com/organization/theparmaway
-- Works on: TheParmaWay (work with us: https://arpitmehta946.github.io/work-with-us.html; monthly India AI Shortlist: https://arpitmehta946.github.io/india-ai-shortlist.html)
+- Works on: TheParmaWay (work with us: https://arpitmehta946.github.io/work-with-us.html; monthly India AI Shortlist: https://arpitmehta946.github.io/india-ai-shortlist.html; year-end report India's AI Shortlist 2026: https://arpitmehta946.github.io/india-ai-shortlist-2026.html)
 - Built: PayEdd, a payroll app (2025)
 - Certified: Apple Ads (Apple, 2026), Google Analytics (Google Skillshop, 2026)
 - Education: B.Tech in Computer Engineering, Lovely Professional University (2019 to 2023)
