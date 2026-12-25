@@ -108,6 +108,58 @@ table.av{width:100%;border-collapse:collapse}
 
 .article p,.lp .prose p,.lp .proof,.faq details p,.card p,.why,.shot{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .article .byline,.article .kicker,.stat span{text-align:left}
+
+/* 4. social set */
+.social{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px;align-items:start}
+.post{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:20px 22px}
+.post .who{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.post .who img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.post .who b{display:block;font-family:var(--display);font-size:15px}
+.post .who span{font-family:var(--display);font-size:12px;color:var(--ink2)}
+.post .plat{font-family:var(--display);font-weight:700;font-size:12px;color:var(--gulal);margin-bottom:10px}
+.post p{font-size:16px;line-height:1.55;font-family:Inter,"Segoe UI",system-ui,sans-serif}
+.post p+p{margin-top:12px}
+.post .tags{color:var(--gulal)}
+.post .fc{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);font-size:14px;color:var(--ink2)}
+/* 5. carousel */
+.slides{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.slide{aspect-ratio:4/5;border-radius:12px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;background:var(--sheet);border:1px solid var(--rule)}
+.slide .n{font-family:var(--display);font-size:12px;font-weight:700;color:var(--ink2)}
+.slide h5{font-family:var(--display);font-size:20px;font-weight:800;line-height:1.15;letter-spacing:-.01em;margin:0}
+.slide p{font-size:15px;line-height:1.45;color:var(--ink2);margin-top:8px}
+.slide.dark{background:var(--night);border-color:var(--night)}
+.slide.dark h5{color:#fff}.slide.dark p,.slide.dark .n{color:#D9CDD3}
+.slide .big{font-family:var(--display);font-size:44px;font-weight:800;color:var(--gulal);line-height:1}
+/* 6. calendar */
+.cal{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.calhead{display:grid;grid-template-columns:repeat(3,1fr);background:var(--night);color:#fff}
+.calhead div{padding:18px 22px;border-right:1px solid #33262f}.calhead div:last-child{border-right:0}
+.calhead b{display:block;font-family:var(--display);font-size:12px;color:#F08DB0;margin-bottom:4px}
+.calhead span{font-size:16px;line-height:1.45}
+.pillars{display:flex;flex-wrap:wrap;gap:8px;padding:16px 22px;border-bottom:1px solid var(--rule);background:#FDF6F8}
+.pill{font-family:var(--display);font-size:13px;font-weight:700;border-radius:99px;padding:4px 12px;background:var(--soft);color:var(--gulal)}
+table.ct{width:100%;border-collapse:collapse}
+.ct th{font-family:var(--display);font-size:13px;text-align:left;color:var(--ink2);padding:12px 18px;border-bottom:1px solid var(--rule)}
+.ct td{padding:14px 18px;border-bottom:1px solid var(--rule);vertical-align:top;font-size:16px;line-height:1.5}
+.ct td:first-child{font-family:var(--display);font-weight:700;white-space:nowrap}
+.ct td.t{font-size:17px;color:var(--ink)}
+.ct .pill{font-size:12px;padding:2px 10px;white-space:nowrap}
+/* 7. newsletter */
+.mail{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.mailhead{padding:18px 26px;border-bottom:1px solid var(--rule);background:#FDF6F8;font-family:var(--display);font-size:14px;line-height:1.8}
+.mailhead b{display:inline-block;width:92px;color:var(--ink2)}
+.mailbody{max-width:620px;margin:0 auto;padding:40px 26px 44px}
+.mailbody .masthead{font-family:var(--display);font-weight:800;font-size:15px;color:var(--gulal);border-bottom:2px solid var(--night);padding-bottom:10px;margin-bottom:26px}
+.mailbody h5{font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:-.01em;line-height:1.15;margin:0 0 18px}
+.mailbody p{font-size:18px;line-height:1.7}
+.mailbody p+p{margin-top:16px}
+.mailbody .ps{font-size:16px;color:var(--ink2);margin-top:26px}
+@media (max-width:860px){.social{grid-template-columns:1fr}.slides{grid-template-columns:repeat(2,1fr)}.calhead{grid-template-columns:1fr}.calhead div{border-right:0;border-bottom:1px solid #33262f}
+ table.ct,.ct tbody,.ct tr,.ct td{display:block;width:auto}.ct thead{display:none}.ct tr{border-bottom:1px solid var(--rule);padding:8px 0}.ct td{border:0;padding:4px 18px}}
+.post p,.slide p,.mailbody p,.calhead span{text-align:left}
+.mailbody p{text-align:justify;hyphens:auto}
+@media (max-width:560px){.slides{grid-template-columns:minmax(0,1fr)}.slide{aspect-ratio:auto;min-height:220px}}
+.social>*{min-width:0}
 footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:var(--ink2)}
 .closing{font-size:20px;margin-bottom:24px}
 @media (max-width:760px){.cards{grid-template-columns:1fr}.slug{grid-template-columns:1fr 1fr}.slug div:nth-child(2){border-right:0}
@@ -119,11 +171,15 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 <header class="top"><div class="in">
 <a class="home" href="index.html">Arpit Sharma, an engineer who writes</a>
 <h1>Writing samples</h1>
-<p>A landing page, a blog post and a short video script, each written to do one job: get the right reader to take the next step. They're about my own work, so every number in them can be checked.</p>
+<p>Landing pages, blog posts, scripts, social posts, carousels, content calendars and newsletters, each written to do one job: get the right reader to take the next step. They're about my own work, so every number in them can be checked.</p>
 <ul class="toc">
 <li><a href="#landing-page">Landing page</a></li>
 <li><a href="#blog-post">Blog post</a></li>
 <li><a href="#video-script">Video script</a></li>
+<li><a href="#social-posts">Social posts</a></li>
+<li><a href="#carousel">Carousel</a></li>
+<li><a href="#content-calendar">Content calendar</a></li>
+<li><a href="#newsletter">Newsletter</a></li>
 </ul>
 </div></header>
 
@@ -242,6 +298,107 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 <p class="shot">Shot notes: natural light, phone at eye level, one take per line. Captions on, for anyone watching without sound.</p>
 </div>
 <p class="why"><b>How it's built:</b> hook, hold, convert. A surprising, specific result in the first three seconds, a question left open so viewers stay, a second hook just past the midpoint, one action they can take tonight, and a single clear offer at the end.</p>
+</section>
+
+
+<section class="block" id="social-posts">
+<div class="blockhead"><span class="num">Sample 4</span><h2>One idea, written for three platforms</h2></div>
+<div class="social">
+<div class="post">
+<p class="plat">LinkedIn</p>
+<div class="who"><img src="arpit-sharma.jpg" alt="" width="40" height="40"><div><b>Arpit Sharma</b><span>Engineer who writes</span></div></div>
+<p>20 runs. 18 different answers.</p>
+<p>On 17 December, I asked Google's AI 4 buying questions, 5 times each.</p>
+<p>A month earlier, the same 4 questions gave the same answer every single run.</p>
+<p>Here's what moved, and what didn't:</p>
+<p>1. Nine sites survived both months. Zoho, Bigin and HubSpot were named for CRM in every run.<br>2. Two course providers that appeared in every November run didn't appear once in December.<br>3. It isn't just Google's AI. Across 15 categories, ChatGPT and Google's AI named 118 brands. Only 70 came up in at least 3 of 4 answers.</p>
+<p>The one that stung: my own payroll app, PayEdd, came up in 0 of 46 answers.</p>
+<p>One screenshot is not a result.</p>
+<p>If you run a brand, ask your buyer's question three times this week, in fresh chats, and count how often you're named.</p>
+<p>Have you ever asked AI about your brand twice in a row? Did you get the same answer?</p>
+<p class="fc">First comment: the full data and method, linked.</p>
+</div>
+<div class="post">
+<p class="plat">Instagram caption</p>
+<p>Checked ChatGPT once and felt relieved? Check again.</p>
+<p>Across 20 runs of the same 4 buying questions, Google's AI gave me 18 different sets of links.</p>
+<p>The 30-second test:<br>1. Ask your buyer's question<br>2. Open a new chat and ask again<br>3. Do it a third time<br>4. Count how often you're named</p>
+<p>Named every time? Good. Once, or never? That's worth fixing.</p>
+<p>Save this for your next check.</p>
+<p class="tags">#AISearch #ChatGPT #BrandMarketing #D2CIndia</p>
+</div>
+<div class="post">
+<p class="plat">Facebook</p>
+<p>Quick one for business owners.</p>
+<p>It's tempting to ask ChatGPT or Google's AI about your business once, see what it says, and move on. I did the same, until I started repeating the questions.</p>
+<p>In December, I asked Google's AI the same 4 buying questions, 5 times each. Twenty runs gave me 18 different sets of links.</p>
+<p>So if you checked once, try it three times this week, in a fresh chat each time. Then tell me: did AI name you every time?</p>
+</div>
+</div>
+<p class="why"><b>How it's built:</b> the same finding, rewritten for how each platform is read. LinkedIn opens on a hard number and ends on a question about the reader's own experience, with the link kept for the first comment. Instagram is a skimmable, saveable checklist. Facebook is conversational and invites replies.</p>
+</section>
+
+<section class="block" id="carousel">
+<div class="blockhead"><span class="num">Sample 5</span><h2>Carousel, 8 slides</h2></div>
+<div class="slides">
+<div class="slide dark"><span class="n">1 / 8</span><div><h5>Checked ChatGPT once? That tells you almost nothing.</h5><p>5 checks before you trust what AI says about your brand</p></div></div>
+<div class="slide"><span class="n">2 / 8</span><div><span class="big">4 of 10</span><p>In November, only 4 of 10 buying questions gave Google's AI the same answer in all 5 runs.</p></div></div>
+<div class="slide"><span class="n">3 / 8</span><div><h5>1. Ask three times</h5><p>New chat each time, same words. Count how often you're named, not whether you appeared once.</p></div></div>
+<div class="slide"><span class="n">4 / 8</span><div><h5>2. Ask more than one AI</h5><p>About 48% of Google AI Mode's links were in Google's top 10. For ChatGPT, about 4.5%. They read different pages.</p></div></div>
+<div class="slide"><span class="n">5 / 8</span><div><h5>3. Use your buyer's words</h5><p>Write the question the way a customer would type it, not the way your marketing team would.</p></div></div>
+<div class="slide"><span class="n">6 / 8</span><div><h5>4. Open the pages it cites</h5><p>Comparison articles, directories, review sites, profiles. Do they describe you with the same facts as your site?</p></div></div>
+<div class="slide"><span class="n">7 / 8</span><div><h5>5. Check again next month</h5><p>Same 4 questions, a month apart: 20 runs gave 18 different sets of links.</p></div></div>
+<div class="slide dark"><span class="n">8 / 8</span><div><h5>Want me to run it for you?</h5><p>Send me your buyer's question. Free check within 48 hours. Link in the comments. Save this for later.</p></div></div>
+</div>
+<p class="why"><b>How it's built:</b> the cover makes a bold, specific claim, slide 2 proves it with one number, each middle slide carries one action and one fact so readers keep swiping, and the last slide gives a single next step plus a reason to save.</p>
+</section>
+
+<section class="block" id="content-calendar">
+<div class="blockhead"><span class="num">Sample 6</span><h2>One-month content calendar</h2></div>
+<div class="cal">
+<div class="calhead">
+<div><b>BRAND</b><span>TheParmaWay (sample plan)</span></div>
+<div><b>GOAL FOR THE MONTH</b><span>More free AI check requests from founders and marketing heads</span></div>
+<div><b>AUDIENCE</b><span>Indian brand founders and marketing heads; AI search practitioners</span></div>
+</div>
+<div class="pillars"><span class="pill">Proof: test data</span><span class="pill">Picked or skipped: brand stories</span><span class="pill">How-to: checks anyone can run</span><span class="pill">Behind the lab</span></div>
+<table class="ct">
+<thead><tr><th>Date</th><th>Pillar</th><th>Format</th><th>Working title</th><th>Call to action</th></tr></thead>
+<tbody>
+<tr><td>Tue 5 Jan</td><td><span class="pill">Proof</span></td><td>Image post</td><td class="t">20 runs, 18 different answers: what changed in a month</td><td>Link to the method in the first comment</td></tr>
+<tr><td>Thu 7 Jan</td><td><span class="pill">Behind the lab</span></td><td>Text post</td><td class="t">Why I test every question three times</td><td>Question about the reader's own checks</td></tr>
+<tr><td>Tue 12 Jan</td><td><span class="pill">How-to</span></td><td>Carousel</td><td class="t">5 checks before you trust what AI says about your brand</td><td>Save, plus free check</td></tr>
+<tr><td>Thu 14 Jan</td><td><span class="pill">Picked or skipped</span></td><td>Image post</td><td class="t">Famous isn't the same as chosen</td><td>Full India list in the first comment</td></tr>
+<tr><td>Tue 19 Jan</td><td><span class="pill">Proof</span></td><td>Image post</td><td class="t">The monthly rerun: which brands stayed on the shortlist</td><td>Free monthly alert</td></tr>
+<tr><td>Thu 21 Jan</td><td><span class="pill">How-to</span></td><td>Short video</td><td class="t">Ask AI three times</td><td>Free check, link in comments</td></tr>
+<tr><td>Tue 26 Jan</td><td><span class="pill">Picked or skipped</span></td><td>Image post</td><td class="t">The one page AI kept reading in our category</td><td>Question about pages readers have seen cited</td></tr>
+<tr><td>Thu 28 Jan</td><td><span class="pill">Behind the lab</span></td><td>Text post</td><td class="t">What a month of AI answers taught me about my own brand</td><td>Free check</td></tr>
+</tbody>
+</table>
+<p class="shot">Posting time: Tuesday and Thursday, 9:30 PM IST, never on back-to-back days. Every post opens with a real number from the tests, and links go in the first comment.</p>
+</div>
+<p class="why"><b>How it's built:</b> one goal for the month, four pillars that rotate so no week repeats, a format chosen for each idea rather than the other way round, and a clear call to action on every post.</p>
+</section>
+
+<section class="block" id="newsletter">
+<div class="blockhead"><span class="num">Sample 7</span><h2>Email newsletter</h2></div>
+<div class="mail">
+<div class="mailhead"><b>Subject</b>The 9 sites AI never stopped naming<br><b>Preview</b>And the 2 it dropped without warning</div>
+<div class="mailbody">
+<p class="masthead">The Shortlist · from TheParmaWay</p>
+<h5>The answers moved. Nine sites didn't.</h5>
+<p>Hi there,</p>
+<p>In November, I asked Google's AI four buying questions, five times each. Every run gave the same answer. It felt settled.</p>
+<p>On 17 December, I asked the same four questions the same way. Twenty runs gave me 18 different sets of links.</p>
+<p>But nine sites showed up in every single run, in both months. Zoho, Bigin and HubSpot for CRM. IIM Mumbai, College Vidya, LPU Online and learn.vcnow.in for online MBAs. The income tax portal for filing ITR. Skill India Digital Hub for digital marketing courses.</p>
+<p>And two course providers that AI named in every November run weren't named once in December.</p>
+<p>So the question isn't whether AI mentions you once. It's whether you're the name it keeps coming back to.</p>
+<p>If you want to know which side of that line you're on, reply with the question your buyers ask. I'll run it and tell you who AI names, free, within 48 hours.</p>
+<p>Arpit</p>
+<p class="ps">P.S. The full December data, all 15 categories, is in <a href="india-ai-shortlist-2026.html">India's AI Shortlist 2026</a>.</p>
+</div>
+</div>
+<p class="why"><b>How it's built:</b> a subject line that names a specific number, a preview line that opens a second question, a short story with a twist, one idea per paragraph, and and a call to action that asks for a reply, so the next step is a real conversation.</p>
 </section>
 
 <p class="closing">Want writing like this for your brand? See the <a href="work-with-us.html">ways we work together</a>, or email <a href="mailto:arpitmehtam@gmail.com">arpitmehtam@gmail.com</a>.</p>
