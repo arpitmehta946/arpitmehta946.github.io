@@ -160,6 +160,51 @@ table.ct{width:100%;border-collapse:collapse}
 .mailbody p{text-align:justify;hyphens:auto}
 @media (max-width:560px){.slides{grid-template-columns:minmax(0,1fr)}.slide{aspect-ratio:auto;min-height:220px}}
 .social>*{min-width:0}
+/* 9-13 */
+.snap{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule);border-radius:12px;overflow:hidden;margin:4px 0 8px;background:#FDF6F8}
+.snap div{padding:14px 16px;border-right:1px solid var(--rule)}.snap div:last-child{border-right:0}
+.snap b{display:block;font-family:var(--display);font-size:12px;color:var(--gulal);margin-bottom:4px}
+.snap span{font-family:var(--display);font-size:15px;line-height:1.35;display:block}
+.cs ol.steps{margin:0;padding-left:22px}.cs ol.steps li{font-size:19px;line-height:1.6;margin-bottom:10px}
+table.ba{width:100%;border-collapse:collapse;font-size:16px;margin-top:6px}
+.ba th{font-family:var(--display);font-size:13px;text-align:left;color:var(--ink2);padding:10px 12px;border-bottom:2px solid var(--night)}
+.ba td{padding:12px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.45}
+.ba td:first-child{font-family:var(--display);font-weight:700;white-space:nowrap}
+.ba td:last-child{color:var(--ink)}.ba td:nth-child(2){color:var(--ink2)}
+.pr{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:56px clamp(22px,7vw,96px);max-width:860px}
+.pr .rel{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.02em;color:var(--gulal);margin-bottom:14px}
+.pr h3{font-size:clamp(26px,3.6vw,36px);font-weight:800;line-height:1.15;margin-bottom:14px}
+.pr .sub{font-style:italic;color:var(--ink2);font-size:19px;margin-bottom:24px}
+.pr p,.pr li{font-size:18px;line-height:1.7}.pr p+p,.pr ul+p,.pr p+ul{margin-top:16px}
+.pr ul{padding-left:22px}.pr li{margin-bottom:6px}.pr p b{font-family:var(--display)}
+.pr .end{text-align:center;font-family:var(--display);font-weight:800;margin-top:28px}
+.aud{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.verdict{padding:18px 22px;font-size:18px;line-height:1.55;border-bottom:1px solid var(--rule);background:var(--soft)}
+.verdict b{font-family:var(--display)}
+.ct td.n{font-family:var(--display);font-weight:800;color:var(--gulal);text-align:right;white-space:nowrap}
+.aud .ct td:first-child{white-space:normal;max-width:260px}
+.recs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule)}
+.recs div{padding:18px 22px;border-right:1px solid var(--rule)}.recs div:last-child{border-right:0}
+.recs b{font-family:var(--display);font-size:18px;color:var(--gulal)}.recs p{font-size:16px;line-height:1.55;margin-top:6px}
+.about .byline img{width:44px;height:44px}
+.prodwrap{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:34px clamp(20px,4vw,40px)}
+.prodintro{max-width:680px;margin-bottom:26px}
+.prodintro .plat{font-family:var(--display);font-weight:700;font-size:13px;color:var(--gulal);margin-bottom:8px}
+.prodintro h3{font-size:clamp(24px,3vw,30px);font-weight:800;margin-bottom:10px;line-height:1.2}
+.prodintro p{font-size:18px;line-height:1.6}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.prod{border:1px solid var(--rule);border-radius:14px;padding:22px;background:#fff}
+.prod.hi{border:2px solid var(--gulal)}
+.prod .plan{font-family:var(--display);font-weight:800;font-size:16px;display:flex;justify-content:space-between;gap:8px}
+.prod .plan span{color:var(--gulal)}
+.prod h5{font-family:var(--display);font-size:20px;font-weight:800;line-height:1.2;margin:12px 0 10px}
+.prod p{font-size:16px;line-height:1.55}
+.prod ul{margin:14px 0 0;padding-left:18px;font-size:15px;line-height:1.6;color:var(--ink2)}
+.prodnote{margin-top:18px;font-size:16px;color:var(--ink2)}
+.pr p,.pr li,.verdict,.prodintro p,.prod p{text-align:justify;hyphens:auto}
+@media (max-width:860px){.snap,.recs{grid-template-columns:1fr 1fr}.snap div:nth-child(2){border-right:0}.snap div{border-bottom:1px solid var(--rule)}.recs{grid-template-columns:1fr}.recs div{border-right:0;border-bottom:1px solid var(--rule)}.prods{grid-template-columns:minmax(0,1fr)}
+ table.ba,.ba tbody,.ba tr,.ba td{display:block;width:auto}.ba thead{display:none}.ba tr{border-bottom:1px solid var(--rule);padding:8px 0}.ba td{border:0;padding:3px 0}
+ .aud .ct td.n{text-align:left}.aud .ct td[rowspan]{display:none}.prod p,.pr p,.pr li{text-align:left}}
 footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:var(--ink2)}
 .closing{font-size:20px;margin-bottom:24px}
 @media (max-width:760px){.cards{grid-template-columns:1fr}.slug{grid-template-columns:1fr 1fr}.slug div:nth-child(2){border-right:0}
@@ -171,7 +216,7 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 <header class="top"><div class="in">
 <a class="home" href="index.html">Arpit Sharma, an engineer who writes</a>
 <h1>Writing samples</h1>
-<p>Landing pages, blog posts, scripts, social posts, carousels, content calendars and newsletters, each written to do one job: get the right reader to take the next step. They're about my own work, so every number in them can be checked.</p>
+<p>Landing pages, blog posts, scripts, social posts, carousels, content calendars, newsletters, case studies, press releases, audits, About pages and product descriptions, each written to do one job: get the right reader to take the next step. They're about my own work, so every number in them can be checked.</p>
 <ul class="toc">
 <li><a href="#landing-page">Landing page</a></li>
 <li><a href="#blog-post">Blog post</a></li>
@@ -180,6 +225,12 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 <li><a href="#carousel">Carousel</a></li>
 <li><a href="#content-calendar">Content calendar</a></li>
 <li><a href="#newsletter">Newsletter</a></li>
+<li><a href="#youtube-script">YouTube script</a></li>
+<li><a href="#case-study">Case study</a></li>
+<li><a href="#press-release">Press release</a></li>
+<li><a href="#content-audit">Content audit</a></li>
+<li><a href="#about-page">About page</a></li>
+<li><a href="#product-descriptions">Product descriptions</a></li>
 </ul>
 </div></header>
 
@@ -398,7 +449,212 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 <p class="ps">P.S. The full December data, all 15 categories, is in <a href="india-ai-shortlist-2026.html">India's AI Shortlist 2026</a>.</p>
 </div>
 </div>
-<p class="why"><b>How it's built:</b> a subject line that names a specific number, a preview line that opens a second question, a short story with a twist, one idea per paragraph, and and a call to action that asks for a reply, so the next step is a real conversation.</p>
+<p class="why"><b>How it's built:</b> a subject line that names a specific number, a preview line that opens a second question, a short story with a twist, one idea per paragraph, and a call to action that asks for a reply, so the next step is a real conversation.</p>
+</section>
+
+<section class="block" id="youtube-script">
+<div class="blockhead"><span class="num">Sample 8</span><h2>YouTube script, about 3 minutes</h2></div>
+<div class="script">
+<div class="slug">
+<div><b>TITLE</b><span>I asked AI to pick India's best brands. Famous didn't win.</span></div>
+<div><b>LENGTH</b><span>About 3 minutes</span></div>
+<div><b>FORMAT</b><span>YouTube video, talking head plus screen</span></div>
+<div><b>GOAL</b><span>Free check requests</span></div>
+</div>
+<table class="av">
+<thead><tr><th>Time</th><th>Video</th><th>Audio</th></tr></thead>
+<tbody>
+<tr><td class="time">0:00<em>Hook</em></td><td class="video">Two AI answers to the same question, side by side. Different links light up.<br><span class="ost">Same question. Different answer.</span></td><td class="audio">"In November, I asked Google's AI the same four buying questions, five times each. Every answer matched. In December, I asked again. Same questions, same account. Twenty runs. Eighteen different sets of links."</td></tr>
+<tr><td class="time">0:15<em>Promise</em></td><td class="video">Face to camera, close.</td><td class="audio">"So if AI recommends your business today, that's no promise it will next month. In the next three minutes, I'll show you which brands AI keeps coming back to, why being famous doesn't decide it, and a check you can run on your own brand tonight."</td></tr>
+<tr><td class="time">0:32<em>Credibility</em></td><td class="video">Scroll through a spreadsheet of logged answers.<br><span class="ost">Every answer logged since October</span></td><td class="audio">"Quick context. I'm Arpit. Since October, I've been asking ChatGPT and Google's AI the questions Indian buyers actually ask, and logging every answer."</td></tr>
+<tr><td class="time">0:42<em>Point 1</em></td><td class="video">Animated count: 118 names shrink to 70.<br><span class="ost">118 named. 70 shortlisted.</span></td><td class="audio">"Between the third and the eleventh of December, I asked both tools for the best brands in fifteen categories, four answers each. A hundred and eighteen brands got named. Only seventy came up in at least three of the four answers. Those seventy are the names a buyer keeps seeing."</td></tr>
+<tr><td class="time">1:00</td><td class="video">Earbuds answer on screen. A gap where boAt would be.<br><span class="ost">0 of 4</span></td><td class="audio">"And fame didn't decide who made it. By IDC's count, boAt led India's wearables market in 2025. Ask for the best wireless earbuds under two thousand rupees, and it showed up in zero of four answers. Noise, OnePlus, Realme and CMF were named instead."</td></tr>
+<tr><td class="time">1:18<em>Re-hook</em></td><td class="video">Cut to face. Then the calculator answer.<br><span class="ost">0 of 46</span></td><td class="audio">"Before you call that a big-brand problem, it happened to me too. I built a payroll app called PayEdd. Forty-six answers from four AI tools, and it came up zero times. When I asked Google's AI for a simple payroll app for a small shop, it didn't recommend any app. It built a payroll calculator inside the answer. Three times out of three."</td></tr>
+<tr><td class="time">1:40<em>Point 2</em></td><td class="video">Split screen, two bars.<br><span class="ost">48% vs 4.5%</span></td><td class="audio">"So what decides it? Partly, where each AI looks. About forty-eight percent of the links Google's AI gave me were pages already in Google's top ten. For ChatGPT, it was about four and a half percent. ChatGPT leaned on brand pages, profiles and articles elsewhere. Ranking on Google helps with Google's AI. With ChatGPT, it does far less."</td></tr>
+<tr><td class="time">2:02<em>Point 3</em></td><td class="video">Nine logos hold steady while others fade.<br><span class="ost">9 sites never dropped</span></td><td class="audio">"Some names held on anyway. Nine sites showed up in every run, in November and December. Zoho, Bigin and HubSpot for CRM were three of them."</td></tr>
+<tr><td class="time">2:15<em>Payoff</em></td><td class="video">Checklist builds line by line.<br><span class="ost">Your check, 4 steps</span></td><td class="audio">"Here's the check. One: write down three questions your buyers ask, in their words. Two: ask each one in ChatGPT and Google's AI, three times, in a fresh chat. Three: note who gets named and which pages get cited. Four: open those pages and make sure they describe you with the same facts as your website."</td></tr>
+<tr><td class="time">2:40<em>CTA</em></td><td class="video">Face to camera.<br><span class="ost">Free check, link below</span></td><td class="audio">"No time to run it? Send me the question your buyers ask. I'll tell you who AI recommends, free, within 48 hours. The link's in the description."</td></tr>
+<tr><td class="time">2:52<em>End screen</em></td><td class="video">Report cover and the next video.</td><td class="audio">"All fifteen categories are in the full report, linked below too. See you in the next one."</td></tr>
+</tbody>
+</table>
+<p class="shot">Thumbnail: face plus two answer cards that don't match, three words: "Same question, different answer." Description: the promise in line one, then the free check, the report, and chapters at 0:00, 0:42, 1:18, 1:40, 2:15.</p>
+</div>
+<p class="why"><b>How it's built:</b> the first fifteen seconds show the strangest result, then promise exactly what the viewer gets. A one-line credibility check comes before the first point, a personal twist lands near the middle to hold attention, and the payoff is a check viewers can do themselves, so the offer at the end feels earned.</p>
+</section>
+
+<section class="block" id="case-study">
+<div class="blockhead"><span class="num">Sample 9</span><h2>Case study</h2></div>
+<div class="article cs">
+<div class="inner">
+<p class="kicker">Case study · AI search</p>
+<h3 class="title">AI thought I was someone else. Here's what fixed it, and what didn't.</h3>
+<div class="snap">
+<div><b>Client</b><span>My own name: Arpit Sharma, TheParmaWay</span></div>
+<div><b>Problem</b><span>Google's AI mixed me up with another Arpit Sharma</span></div>
+<div><b>Work</b><span>22 October to 18 November 2026</span></div>
+<div><b>Result</b><span>4 of 4 AI tools found me, in 3 of 3 runs</span></div>
+</div>
+<h4>The problem</h4>
+<p>Arpit Sharma is a common name. On 22 October, I asked four AI tools who I was. ChatGPT wasn't sure. Gemini said it had no record of me and listed three other Arpits. Perplexity found me, but quoted an old version of my profile.</p>
+<p>On 2 November, it got worse. Google's AI Mode blended me with another Arpit Sharma who also works in SEO. It used his website and my old LinkedIn, and gave three different answers in three tries.</p>
+<p>If AI can't tell who you are, it can't recommend you. For a brand, that's the whole game.</p>
+<h4>What I changed</h4>
+<ol class="steps">
+<li><b>2 November.</b> Wrote one description of who I am and put the same words everywhere: my site, LinkedIn and every profile.</li>
+<li><b>13 to 14 November.</b> Removed old wording from my site that told a different story.</li>
+<li><b>16 November.</b> Cleaned up my LinkedIn About and Featured sections.</li>
+<li><b>18 November.</b> Added an About page that says plainly who I am and what I do.</li>
+</ol>
+<h4>The results</h4>
+<table class="ba">
+<thead><tr><th>AI tool</th><th>Before (22 Oct to 2 Nov)</th><th>After (18 Nov)</th></tr></thead>
+<tbody>
+<tr><td>Google AI Mode</td><td>Blended me with another Arpit; 3 answers in 3 tries</td><td>Found me 3 of 3, cited my site 3 of 3</td></tr>
+<tr><td>Gemini</td><td>"No record", listed three other Arpits</td><td>Found me 3 of 3, cited my site 3 of 3</td></tr>
+<tr><td>Perplexity</td><td>Found me, quoted an old profile</td><td>Found me 3 of 3, cited my site 3 of 3</td></tr>
+<tr><td>ChatGPT</td><td>Unsure who I was</td><td>Found me 3 of 3, cited my site 0 of 3</td></tr>
+</tbody>
+</table>
+<h4>What still isn't fixed</h4>
+<p>On 13 December, I asked just "Who is Arpit Sharma?" Google's AI, Perplexity and ChatGPT all listed other people in every run. Add the words "an engineer who writes", and Google's AI and Perplexity found me 3 of 3, citing my site.</p>
+<p>ChatGPT is the stubborn one. On 22 December, it described me correctly in 3 of 3 fresh chats, but cited my Medium profile every time and my website never.</p>
+<h4>What any brand can take from this</h4>
+<p><b>Own a phrase.</b> A common name needs a label only you use. Adding "an engineer who writes" is what made AI pick me out from the other Arpits.</p>
+<p><b>Say the same thing everywhere.</b> AI built its picture of me from old pages. The fix was making every page agree.</p>
+<p><b>Each AI trusts different places.</b> Google's AI took my site. ChatGPT took Medium. Check them separately.</p>
+<p><b>Check again every month.</b> A fix in November isn't a guarantee in December.</p>
+<div class="endcta">
+<p>Is AI mixing your brand up with someone else? Send me the question your buyers ask, and I'll show you what AI says, free, within 48 hours.</p>
+<a class="cta" href="work-with-us.html">Run my free check</a>
+</div>
+<p class="note">Method: three runs per question per tool, fresh or temporary chats, dates as stated. The other Arpit Sharma isn't named here on purpose.</p>
+</div>
+</div>
+<p class="why"><b>How it's built:</b> a snapshot box so a busy reader gets the result in five seconds, a problem the reader can feel, dated steps so the work is believable, a before-and-after table, and an honest section on what didn't work. Admitting the limits is what makes the wins credible.</p>
+</section>
+
+<section class="block" id="press-release">
+<div class="blockhead"><span class="num">Sample 10</span><h2>Press release</h2></div>
+<div class="pr">
+<p class="rel">For immediate release</p>
+<h3>ChatGPT and Google's AI named 118 brands for Indian buyers. Only 70 made the shortlist.</h3>
+<p class="sub">TheParmaWay's India's AI Shortlist 2026 finds that being well known did not guarantee a place in AI answers, and that the answers changed from month to month.</p>
+<p><b>Amb, Himachal Pradesh, December 2026:</b> TheParmaWay, an AI search lab run by engineer and writer Arpit Sharma, has published India's AI Shortlist 2026, a free report on which brands ChatGPT and Google AI Mode recommend when Indian buyers ask for the "best ___ in India".</p>
+<p>Between 3 and 11 December 2026, the lab asked both tools about 15 product and service categories and collected 4 answers for each. Across 60 answers, 118 brands were named. Seventy were named in at least 3 of 4 answers, which the report defines as the shortlist. Fifty of those 70 places went to Indian-founded brands.</p>
+<p><b>Key findings</b></p>
+<ul>
+<li>Five categories were all-Indian: billing, payroll, mattress, checkout and electric scooters.</li>
+<li>boAt, which IDC counted as India's wearables market leader in 2025 with a 29.2% share, was named in 0 of 4 answers for "best wireless earbuds under Rs 2,000 in India".</li>
+<li>Answers moved. Four buying questions that gave the same answer in all 5 runs on 18 November gave 18 different sets of links across 20 runs on 17 December.</li>
+<li>The two AI tools read different pages. About 48% of Google AI Mode's links were pages already in Google's top 10, against about 4.5% for ChatGPT.</li>
+</ul>
+<p>"Being a big or well-known brand did not guarantee a place," said Arpit Sharma, who runs TheParmaWay. "Being described clearly on the pages AI reads did more. One screenshot is not a result. What matters is being the name AI comes back to, run after run."</p>
+<p>The report closes with five steps brands can take in 2027 and offers a free check: brands can send the question their buyers ask and receive the names AI recommends within 48 hours.</p>
+<p><b>Method</b><br>One account per tool, temporary or default chats, 3 to 5 answers per question, run in November and December 2026. Brands were counted by name. The report is a snapshot of what AI said on those days, not a ranking or a judgement of any brand.</p>
+<p><b>About TheParmaWay</b><br>TheParmaWay is an AI search lab run by Arpit Sharma, an engineer who writes, from Amb, Himachal Pradesh. It asks ChatGPT, Gemini, Perplexity and Google AI Mode the questions buyers ask, logs every answer and publishes the results.</p>
+<p><b>Media contact</b><br>Arpit Sharma, arpitmehtam@gmail.com<br>Full report: <a href="india-ai-shortlist-2026.html">India's AI Shortlist 2026</a></p>
+<p class="end">###</p>
+</div>
+<p class="why"><b>How it's built:</b> the headline carries the number a journalist can lead with, the first paragraph answers who, what, where and when, findings are scannable, the quote adds a view rather than repeating the facts, and method, boilerplate and contact sit at the end, where editors look for them.</p>
+</section>
+
+<section class="block" id="content-audit">
+<div class="blockhead"><span class="num">Sample 11</span><h2>Content audit</h2></div>
+<div class="aud">
+<div class="calhead">
+<div><b>Account</b><span>My own LinkedIn, audited the way I'd audit yours</span></div>
+<div><b>Scope</b><span>15 posts, late October to early December 2026</span></div>
+<div><b>Data</b><span>Impressions as of 9 December 2026; 1,033 followers</span></div>
+</div>
+<div class="verdict"><b>The short version:</b> stories carry this account. Data on its own stalls at around 100 impressions. Format, timing and the first hour matter more than the topic.</div>
+<table class="ct">
+<thead><tr><th>Post</th><th>Format</th><th>Impressions</th><th>Read</th></tr></thead>
+<tbody>
+<tr><td>AI mixed me up with another Arpit Sharma</td><td>Personal story</td><td class="n">980</td><td>Best by far. A moment anyone can feel, then the proof.</td></tr>
+<tr><td>Wedding joke</td><td>Humour</td><td class="n">371</td><td>Light and shareable.</td></tr>
+<tr><td>6-page carousel</td><td>Carousel</td><td class="n">339</td><td>Most conversation: 13 comments.</td></tr>
+<tr><td>Google's new Business Hub, with my own data</td><td>News plus data</td><td class="n">327</td><td>Timely news gave the data a reason to exist.</td></tr>
+<tr><td>LinkedIn article</td><td>Article</td><td class="n">242</td><td>Solid for a long read.</td></tr>
+<tr><td>The Google rankings myth</td><td>Opinion</td><td class="n">234</td><td>Pushing back on a belief works.</td></tr>
+<tr><td>Robots data</td><td>Data</td><td class="n">185</td><td>Only 5 days old at the time.</td></tr>
+<tr><td>A correction</td><td>Update</td><td class="n">116</td><td>Worth doing for trust, not reach.</td></tr>
+<tr><td>Reaction to an OpenAI claim</td><td>News</td><td class="n">113</td><td>News without a personal angle.</td></tr>
+<tr><td>Six brands tested</td><td>Data</td><td class="n">108</td><td rowspan="4">Four data-only posts, all between 94 and 108.</td></tr>
+<tr><td>AI Mode and my name</td><td>Data</td><td class="n">101</td></tr>
+<tr><td>Gemini results</td><td>Data</td><td class="n">97</td></tr>
+<tr><td>150 AI answers</td><td>Data</td><td class="n">94</td></tr>
+<tr><td>Local plumber test</td><td>Data</td><td class="n">49</td><td>Posted the day after another post.</td></tr>
+<tr><td>Introducing TheParmaWay</td><td>Announcement</td><td class="n">11</td><td>After 12 hours. No proof in the hook, no replies in the first hour.</td></tr>
+</tbody>
+</table>
+<div class="recs">
+<div><b>Keep</b><p>Open with a personal moment, then the number. The story post did nine to ten times what a data-only post did.</p></div>
+<div><b>Stop</b><p>Data posts with no story. Posting on back-to-back days. Announcements that matter to us more than to the reader.</p></div>
+<div><b>Start</b><p>One carousel a month for saves and comments. A real number in line one. Replies to every comment within the first hour.</p></div>
+</div>
+</div>
+<p class="why"><b>How it's built:</b> the verdict comes first, so a founder can stop reading after one line. Every post is listed with its real number, weak ones included, and every recommendation traces back to a row in the table.</p>
+</section>
+
+<section class="block" id="about-page">
+<div class="blockhead"><span class="num">Sample 12</span><h2>About page</h2></div>
+<div class="article about">
+<div class="inner">
+<div class="byline"><img src="arpit-sharma.jpg" alt="Arpit Sharma" width="44" height="44"><span>About · Arpit Sharma</span></div>
+<h3 class="title">I test what AI says about brands. Then I write the pages that change it.</h3>
+<p>Hi, I'm Arpit Sharma, an engineer who writes, from Amb, a small town in Himachal Pradesh.</p>
+<p>I run TheParmaWay, an AI search lab. Since October, I've asked ChatGPT, Gemini, Perplexity and Google's AI the questions buyers ask, logged every answer, and published what I found.</p>
+<p>The test that taught me the most was about me. In November, Google's AI mixed me up with another Arpit Sharma, borrowed his website and gave me three different answers in three tries. Then I checked my own payroll app, PayEdd. Four AI tools, 46 answers. Not one mention.</p>
+<p>So I know how it feels when AI recommends someone else. I also know what fixed it for me, and what didn't.</p>
+<h4>What the tests keep showing</h4>
+<p><b>Answers move.</b> The same four questions gave one answer all through November and 18 different sets of links in December.</p>
+<p><b>Famous isn't chosen.</b> 118 brands named, 70 shortlisted. Some of India's best-known names missed out.</p>
+<p><b>Each AI reads different pages.</b> What works for Google's AI does far less for ChatGPT.</p>
+<h4>What I do for brands</h4>
+<p>I write the pages buyers and AI both read: landing pages, blog posts, case studies, video scripts, social posts and newsletters. Every claim is sourced, and every page says the same thing about you in the same words.</p>
+<h4>How I work</h4>
+<p>I ask every question at least three times. I publish the method with the data. If I can't source a number, it doesn't go in.</p>
+<p>Before all this, I studied Computer Engineering at Lovely Professional University (2019 to 2023) and built PayEdd, a payroll app for Indian small businesses.</p>
+<div class="endcta">
+<p>Curious what AI says about you? Send me the question your buyers ask. I'll tell you who AI recommends, free, within 48 hours.</p>
+<a class="cta" href="work-with-us.html">Run my free check</a>
+</div>
+</div>
+</div>
+<p class="why"><b>How it's built:</b> an About page is a sales page in disguise. It opens with what I do for the reader, earns trust with a story where I'm the one who got it wrong, turns the lessons into proof, and keeps credentials short and near the end, where they back up the story instead of replacing it.</p>
+</section>
+
+<section class="block" id="product-descriptions">
+<div class="blockhead"><span class="num">Sample 13</span><h2>Product descriptions</h2></div>
+<div class="prodwrap">
+<div class="prodintro">
+<p class="plat">PayEdd · product page</p>
+<h3>Payroll for Indian small businesses, from your phone</h3>
+<p>Add your staff once. Each month, run payroll, and PayEdd creates a payslip for every employee and sends it on WhatsApp. Record salary advances as you go, and keep a digital history instead of a register.</p>
+</div>
+<div class="prods">
+<div class="prod">
+<p class="plan">Free <span>₹0</span></p>
+<h5>Try payroll on your phone before you pay a rupee.</h5>
+<p>Made for a shop with a couple of staff. Run payroll for up to 3 employees and keep last month's history.</p>
+<ul><li>Up to 3 employees</li><li>1 month of history</li><li>Payslips carry a PayEdd watermark</li></ul>
+</div>
+<div class="prod hi">
+<p class="plan">Pro <span>₹399/month</span></p>
+<h5>Payslips on your staff's WhatsApp, not on paper.</h5>
+<p>Run payroll for up to 15 employees and send every payslip straight to WhatsApp, with your records ready to export.</p>
+<ul><li>Up to 15 employees</li><li>WhatsApp payslip delivery</li><li>CSV export and 6 months of history</li></ul>
+</div>
+<div class="prod">
+<p class="plan">Growth <span>₹799/month</span></p>
+<h5>One app for every business you run.</h5>
+<p>For owners with more than one business. No cap on staff, and a link you can share with your CA so they can see the payroll.</p>
+<ul><li>Unlimited employees</li><li>More than one business</li><li>A share link for your CA and 24 months of history</li></ul>
+</div>
+</div>
+<p class="prodnote">Every new account gets 7 days of every Growth feature. When the trial ends, the account moves to Free on its own, so there's nothing to cancel.</p>
+</div>
+<p class="why"><b>How it's built:</b> each plan leads with the one outcome its buyer pays for, written in the buyer's words, then backs it with three plain facts. The trial line answers the question that stops people signing up. All features and prices are taken from PayEdd's live site, checked on 25 December 2026.</p>
 </section>
 
 <p class="closing">Want writing like this for your brand? See the <a href="work-with-us.html">ways we work together</a>, or email <a href="mailto:arpitmehtam@gmail.com">arpitmehtam@gmail.com</a>.</p>
