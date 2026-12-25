@@ -22,156 +22,226 @@ html{color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.6}
 a{color:var(--gulal);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--gulal);outline-offset:3px;border-radius:4px}
-.top{background:var(--night);color:#fff;padding:56px 20px 44px}
-.top .in,.wrap{max-width:860px;margin:0 auto}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gulal);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;margin:0;line-height:1.1}
+p{margin:0}
+/* page header */
+.top{background:var(--night);color:#fff;padding:64px 20px 56px}
+.top .in{max-width:1040px;margin:0 auto}
 .top a.home{color:#F08DB0;font-family:var(--display);font-weight:700;text-decoration:none;font-size:16px}
-h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em;margin:0}
-h1{font-size:clamp(38px,6vw,60px);font-weight:800;margin:18px 0 14px}
-.top p{color:#D9CDD3;max-width:62ch;margin:0;font-size:20px}
-.wrap{padding:28px 20px 80px}
-.toc{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 36px;padding:0;list-style:none}
-.toc a{display:inline-block;background:var(--sheet);border:1px solid var(--rule);border-radius:99px;padding:6px 16px;font-family:var(--display);font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
-.sample{background:var(--sheet);border:1px solid var(--rule);border-radius:18px;padding:34px clamp(20px,4vw,44px);margin-bottom:34px}
-.kind{font-family:var(--display);font-weight:700;font-size:14px;color:var(--gulal);margin:0 0 6px}
-.brief{font-size:16px;color:var(--ink2);background:var(--paper);border-radius:12px;padding:14px 18px;margin:0 0 26px;max-width:none}
-.brief dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0}
-.brief dt{font-family:var(--display);font-weight:700;color:var(--ink);font-size:14px}
-.brief dd{margin:0}
-@media (max-width:600px){.brief dl{grid-template-columns:1fr}.brief dd{margin-bottom:6px}}
-
-.sample h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:12px}
-.sample h3{font-size:22px;font-weight:700;margin:26px 0 8px}
-.sample p{margin:0 0 14px;max-width:66ch}
-.sample ul,.sample ol{margin:0 0 14px;padding-left:22px;max-width:64ch}
-.sample li{margin:5px 0}
-.lede{font-size:22px;color:var(--ink2)}
-.cta{display:inline-block;background:var(--gulal);color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;border-radius:99px;padding:12px 22px;margin-top:6px}
-.script{width:100%;border-collapse:collapse;font-size:17px;margin-top:8px}
-.script th,.script td{text-align:left;vertical-align:top;padding:10px 12px;border-top:1px solid var(--rule)}
-.script th{font-family:var(--display);font-size:14px;color:var(--ink2)}
-.script td:first-child{font-family:var(--display);font-weight:700;white-space:nowrap;color:var(--gulal)}
-.note{font-size:16px;color:var(--ink2)}
-footer{max-width:860px;margin:0 auto;padding:0 20px 48px;font-size:16px;color:var(--ink2)}
-@media (max-width:600px){.script{font-size:15px}.script td,.script th{padding:8px 6px}}
-
-.sample h2.hero{font-size:clamp(30px,4.6vw,46px);margin-bottom:14px}
-.sub{font-size:21px;color:var(--ink2);margin:0 0 18px;max-width:58ch}
-.byline{font-family:var(--display);font-size:14px;color:var(--ink2);margin:0 0 18px}
-.faq details{border-top:1px solid var(--rule);padding:12px 0}
-.faq summary{font-family:var(--display);font-weight:700;cursor:pointer;font-size:18px}
-.faq details p{margin:8px 0 0}
-.endcta{background:var(--paper);border-radius:14px;padding:20px 22px;margin-top:22px}
-.endcta p{margin:0 0 12px}
-.why{margin-top:26px;border-top:1px dashed var(--rule);padding-top:14px;font-size:15px;color:var(--ink2)}
+.top h1{font-size:clamp(40px,6vw,64px);font-weight:800;margin:18px 0 16px}
+.top p{color:#D9CDD3;max-width:60ch;font-size:20px}
+.toc{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:28px 0 0}
+.toc a{display:inline-block;border:1px solid #4a3a44;color:#fff;border-radius:99px;padding:7px 18px;font-family:var(--display);font-weight:700;font-size:15px;text-decoration:none}
+.toc a:hover{background:#2a2029}
+/* sections */
+.wrap{max-width:1040px;margin:0 auto;padding:64px 20px 40px}
+.block{margin-bottom:88px}
+.blockhead{display:flex;flex-direction:column;gap:4px;margin-bottom:20px}
+.blockhead .num{font-family:var(--display);font-weight:700;color:var(--gulal);font-size:15px}
+.blockhead h2{font-size:clamp(26px,3.4vw,34px);font-weight:800}
+.why{margin-top:18px;font-size:16px;color:var(--ink2);max-width:72ch}
 .why b{font-family:var(--display);color:var(--ink)}
-.sample .beats{list-style:none;padding:0;margin:8px 0 0;max-width:none}
-.beats li{display:grid;grid-template-columns:88px 1fr;gap:14px;border-top:1px solid var(--rule);padding:14px 0;margin:0}
-.beats .t{font-family:var(--display);font-weight:700;color:var(--gulal);font-size:15px}
-.beats .vo{font-size:19px;margin:0 0 4px}
-.beats .sc{font-size:15px;color:var(--ink2);margin:0}
-.beats .tag{display:inline-block;font-family:var(--display);font-size:12px;font-weight:700;background:var(--soft);color:var(--gulal);border-radius:99px;padding:1px 9px;margin-left:6px;vertical-align:2px}
-@media (max-width:600px){.beats li{grid-template-columns:1fr;gap:4px}}
+.cta{display:inline-block;background:var(--gulal);color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;border-radius:99px;padding:13px 24px;font-size:17px}
+/* 1. landing page in a browser frame */
+.browser{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px -36px rgba(36,16,28,.45)}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#F5EAEE;border-bottom:1px solid var(--rule)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#E3C9D3;display:block}
+.bar span{margin-left:12px;flex:1;background:#fff;border:1px solid var(--rule);border-radius:99px;padding:3px 14px;font-family:var(--display);font-size:13px;color:var(--ink2)}
+.lp section{padding:48px clamp(22px,6vw,72px)}
+.lp .hero{text-align:center;padding-top:64px;padding-bottom:56px;background:linear-gradient(180deg,#fff, #FDF6F8)}
+.lp .hero h3{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:17ch;margin:0 auto 18px}
+.lp .hero p{font-size:21px;color:var(--ink2);max-width:46ch;margin:0 auto 28px}
+.lp .hero small{display:block;margin-top:14px;font-family:var(--display);font-size:13px;color:var(--ink2)}
+.lp h4{font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.01em;margin:0 0 16px}
+.lp .prose{max-width:64ch}
+.lp .prose p+p{margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:6px}
+.card{border:1px solid var(--rule);border-radius:14px;padding:22px}
+.card b{display:block;font-family:var(--display);font-size:18px;margin-bottom:6px}
+.card p{font-size:17px;color:var(--ink2)}
+.lp .alt{background:var(--paper)}
+.proof{font-size:17px;color:var(--ink2);margin-top:20px;max-width:64ch}
+.faq details{border-bottom:1px solid var(--rule);padding:16px 0}
+.faq details:first-of-type{border-top:1px solid var(--rule)}
+.faq summary{font-family:var(--display);font-weight:700;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--gulal);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:10px;max-width:64ch;color:var(--ink2)}
+.lp .final{background:var(--night);color:#fff;text-align:center}
+.lp .final h4{color:#fff;font-size:30px;margin-bottom:8px}
+.lp .final p{color:#D9CDD3;margin-bottom:24px}
+/* 2. article */
+.article{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:64px clamp(22px,7vw,96px)}
+.article .inner{max-width:680px;margin:0 auto}
+.kicker{font-family:var(--display);font-weight:700;font-size:14px;color:var(--gulal);margin-bottom:12px}
+.article h3.title{font-size:clamp(32px,4.6vw,46px);font-weight:800;margin-bottom:18px}
+.byline{display:flex;align-items:center;gap:12px;font-family:var(--display);font-size:15px;color:var(--ink2);padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:32px}
+.byline img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.article p{font-size:20px;line-height:1.7}
+.article p+p{margin-top:18px}
+.article h4{font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.01em;margin:44px 0 14px}
+.stat{display:flex;align-items:baseline;gap:16px;background:var(--paper);border-radius:14px;padding:20px 24px;margin:28px 0}
+.stat strong{font-family:var(--display);font-size:46px;font-weight:800;color:var(--gulal);line-height:1}
+.stat span{font-size:18px;color:var(--ink2)}
+blockquote{margin:36px 0;padding:0 0 0 22px;border-left:4px solid var(--gulal);font-family:var(--display);font-size:26px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.article .endcta{border-top:1px solid var(--rule);margin-top:44px;padding-top:28px}
+.article .endcta p{margin-bottom:18px}
+.article .note{font-size:15px;color:var(--ink2);margin-top:28px;line-height:1.6}
+/* 3. A/V script */
+.script{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.slug{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--night);color:#fff}
+.slug div{padding:18px 22px;border-right:1px solid #33262f}
+.slug div:last-child{border-right:0}
+.slug b{display:block;font-family:var(--display);font-size:12px;color:#F08DB0;margin-bottom:4px;letter-spacing:.02em}
+.slug span{font-family:var(--display);font-size:16px;font-weight:700}
+table.av{width:100%;border-collapse:collapse}
+.av th{font-family:var(--display);font-size:13px;text-align:left;color:var(--ink2);padding:14px 22px;border-bottom:1px solid var(--rule);background:#FDF6F8}
+.av td{padding:20px 22px;border-bottom:1px solid var(--rule);vertical-align:top}
+.av tr:last-child td{border-bottom:0}
+.av td.time{width:110px;font-family:var(--display);font-weight:700;color:var(--gulal);font-size:15px;white-space:nowrap}
+.av td.time em{display:block;font-style:normal;font-size:12px;color:var(--ink2);font-weight:700;margin-top:4px}
+.av td.video{width:34%;font-size:16px;color:var(--ink2)}
+.av td.video .ost{display:inline-block;margin-top:8px;background:var(--night);color:#fff;font-family:var(--display);font-weight:700;font-size:13px;border-radius:6px;padding:4px 9px}
+.av td.audio{font-size:19px;line-height:1.55}
+.shot{padding:16px 22px;font-size:15px;color:var(--ink2);border-top:1px solid var(--rule);background:#FDF6F8}
+footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:var(--ink2)}
+.closing{font-size:20px;margin-bottom:24px}
+@media (max-width:760px){.cards{grid-template-columns:1fr}.slug{grid-template-columns:1fr 1fr}.slug div:nth-child(2){border-right:0}
+ table.av, .av tbody, .av tr, .av td{display:block;width:auto}.av thead{display:none}.av tr{border-bottom:1px solid var(--rule)}.av td{border:0;padding:10px 18px}.av td.time{padding-top:18px}.av td.video{width:auto}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="top"><div class="in">
 <a class="home" href="index.html">Arpit Sharma, an engineer who writes</a>
 <h1>Writing samples</h1>
-<p>A landing page, a blog post and a short video script, written to do one job each: get the right reader to take the next step. They're about my own work, so every number in them can be checked.</p>
-</div></header>
-
-<main class="wrap">
+<p>A landing page, a blog post and a short video script, each written to do one job: get the right reader to take the next step. They're about my own work, so every number in them can be checked.</p>
 <ul class="toc">
-<li><a href="#service-page">Landing page</a></li>
+<li><a href="#landing-page">Landing page</a></li>
 <li><a href="#blog-post">Blog post</a></li>
 <li><a href="#video-script">Video script</a></li>
 </ul>
+</div></header>
 
-<article class="sample" id="service-page">
-<p class="kind">Sample 1 · Landing page</p>
-<h2 class="hero">Is ChatGPT recommending your competitor instead of you?</h2>
-<p class="sub">Send me one question your buyers ask. Within 48 hours, you'll know who AI names, how often, and why. It's free.</p>
+<main class="wrap">
+
+<section class="block" id="landing-page">
+<div class="blockhead"><span class="num">Sample 1</span><h2>Landing page</h2></div>
+<div class="browser">
+<div class="bar"><i></i><i></i><i></i><span>theparmaway / ai-shortlist-check</span></div>
+<div class="lp">
+<section class="hero">
+<h3>Is ChatGPT recommending your competitor instead of you?</h3>
+<p>Send me one question your buyers ask. Within 48 hours, you'll know who AI names, how often, and why.</p>
 <a class="cta" href="work-with-us.html">Check my brand for free</a>
+<small>Free. No login or website access needed.</small>
+</section>
 
-<h3>The shortlist your buyers never tell you about</h3>
+<section>
+<h4>The shortlist your buyers never tell you about</h4>
+<div class="prose">
 <p>When a buyer asks ChatGPT for the best option in your category, they don't get ten blue links. They get a handful of names. If yours isn't one of them, you never get the chance to make your case.</p>
 <p>And checking once won't tell you where you stand. In November, I asked Google's AI the same ten buying questions, five times each. Only four came back the same every time.</p>
 <p>Even famous brands slip. boAt led India's wearables market in 2025, by IDC's count. Ask for the best wireless earbuds under Rs 2,000 in India, and it wasn't named once in four answers.</p>
+</div>
+</section>
 
-<h3>What the AI Shortlist Check shows you</h3>
-<ul>
-<li><b>Where you stand:</b> how often you're named across repeated runs, and who's named instead</li>
-<li><b>Why:</b> the pages each AI read before it answered, and whether they describe you</li>
-<li><b>What to do:</b> the three fixes most likely to change the answer</li>
-</ul>
-<p>Since October, I've been asking ChatGPT and Google's AI the questions Indian buyers ask, and logging every answer. That's the method behind every check.</p>
+<section class="alt">
+<h4>What the AI Shortlist Check shows you</h4>
+<div class="cards">
+<div class="card"><b>Where you stand</b><p>How often you're named across repeated runs, and who's named instead.</p></div>
+<div class="card"><b>Why</b><p>The pages each AI read before it answered, and whether they describe you.</p></div>
+<div class="card"><b>What to do</b><p>The three fixes most likely to change the answer.</p></div>
+</div>
+<p class="proof">Since October, I've been asking ChatGPT and Google's AI the questions Indian buyers ask, and logging every answer. That's the method behind every check.</p>
+</section>
 
-<h3>Questions people ask first</h3>
+<section>
+<h4>Questions people ask first</h4>
 <div class="faq">
-<details><summary>Is it really free?</summary><p>Yes. The first check costs nothing. If you'd like help with what it finds, I'll tell you what that would involve, and you decide.</p></details>
+<details open><summary>Is it really free?</summary><p>Yes. The first check costs nothing. If you'd like help with what it finds, I'll tell you what that would involve, and you decide.</p></details>
 <details><summary>Do you need access to my website or accounts?</summary><p>No. All I need is the question your buyers ask, in their own words.</p></details>
 <details><summary>What if we're already being recommended?</summary><p>Then you'll know it isn't a fluke, and you'll see which pages are doing the work, so you can protect them.</p></details>
 <details><summary>Isn't this just SEO?</summary><p>Not quite. About 48% of the links Google's AI used were pages already in Google's top ten. For ChatGPT, it was about 4.5%. Good rankings help with one tool and do far less for the other.</p></details>
 </div>
+</section>
 
-<div class="endcta"><p><b>Your buyers are asking today.</b> Find out what they hear.</p>
-<a class="cta" href="work-with-us.html">Send me your buyers' question</a></div>
+<section class="final">
+<h4>Your buyers are asking today.</h4>
+<p>Find out what they hear.</p>
+<a class="cta" href="work-with-us.html">Send me your buyers' question</a>
+</section>
+</div>
+</div>
+<p class="why"><b>How it's built:</b> problem, agitation, solution. The headline names the fear, the proof comes from real test data, the four questions a cautious buyer asks are answered before the last button, and the first step is free, so there's nothing to risk.</p>
+</section>
 
-<p class="why"><b>How it's built:</b> problem, agitation, solution. The headline names the fear, proof comes from real test data, the four questions a cautious buyer asks are answered before the final button, and the first step is free, so there's nothing to risk.</p>
-</article>
-
-<article class="sample" id="blog-post">
-<p class="kind">Sample 2 · Blog post</p>
-<h2>I asked AI to recommend my own app. It built a calculator instead.</h2>
-<p class="byline">Arpit Sharma · 4 min read</p>
+<section class="block" id="blog-post">
+<div class="blockhead"><span class="num">Sample 2</span><h2>Blog post</h2></div>
+<article class="article"><div class="inner">
+<p class="kicker">AI search · Case study</p>
+<h3 class="title">I asked AI to recommend my own app. It built a calculator instead.</h3>
+<div class="byline"><img src="arpit-sharma.jpg" alt="" width="40" height="40">Arpit Sharma · 4 min read</div>
 
 <p>PayEdd is a payroll app I built for small Indian businesses. So, naturally, I wanted to know whether AI would ever suggest it to anyone.</p>
-<p>Short answer: no. I checked ChatGPT, Gemini, Perplexity and Google's AI Mode, and PayEdd turned up in 0 of 46 answers.</p>
+<p>Short answer: no. I checked ChatGPT, Gemini, Perplexity and Google's AI Mode.</p>
+<div class="stat"><strong>0 of 46</strong><span>answers mentioned PayEdd</span></div>
 <p>Fine. It's a small app. What surprised me was one particular question. I typed "simple payroll app for a small shop in India" into Google's AI, and it skipped apps altogether. It built a payroll calculator right there in the answer. I tried again. Same thing. A third time. Same again.</p>
 <p>I'd assumed this was a small-brand problem. Big brands get recommended, small ones get ignored. Then I ran the same test on brands everyone in India knows, and that idea fell apart quickly.</p>
 
-<h3>Famous isn't the same as chosen</h3>
+<h4>Famous isn't the same as chosen</h4>
 <p>Take boAt. By IDC's count, it led India's wearables market in 2025 with a 29.2% share. I asked ChatGPT and Google's AI for the best wireless earbuds under Rs 2,000 in India. Four answers. boAt wasn't in any of them. Noise, OnePlus, Realme and CMF were.</p>
 <p>It's not as if the AI had never heard of boAt. Ask about smartwatches, and it shows up in two of four answers. It simply didn't link boAt to that earbuds question.</p>
 <p>Ola Electric got 3 of 4 for electric scooters. Not bad, until you notice that Bajaj Chetak, TVS, Ather and Vida got all four.</p>
-<p>All of this came out of a bigger round of testing. Between 3 and 11 December, I asked both tools "best ___ in India" for 15 categories, four answers per category. Sixty answers, 118 brands named. Only 70 of them came up in at least three of the four. If a buyer asks twice, those 70 are the names they'll see again.</p>
+<blockquote>118 brands named. Only 70 made the shortlist.</blockquote>
+<p>All of this came out of a bigger round of testing. Between 3 and 11 December, I asked both tools "best ___ in India" for 15 categories, four answers per category. Sixty answers, 118 brands named. Only 70 of them came up in at least three of the four. Those 70 are the names a buyer sees again.</p>
 
-<h3>Ask again next month, and it changes</h3>
+<h4>Ask again next month, and it changes</h4>
 <p>Here's the part that should worry any brand. On 18 November, I asked Google's AI four buying questions, five times each. Every run matched. On 17 December, I asked the exact same four, the same way. Twenty runs, 18 different sets of links.</p>
 <p>Some names never budged. Nine sites showed up in every single run, both months, with Zoho, Bigin and HubSpot for CRM among them. Others just disappeared. Two course providers that were in every November answer didn't appear once in December.</p>
 
-<h3>ChatGPT and Google's AI aren't reading the same pages</h3>
+<h4>ChatGPT and Google's AI aren't reading the same pages</h4>
 <p>Roughly 48% of the links Google's AI gave me were pages already sitting in Google's top ten. For ChatGPT? About 4.5%. It went to brand pages, profiles and articles elsewhere instead. So ranking well on Google helps you with Google's AI. With ChatGPT, it barely registers.</p>
 
-<h3>What I'd do this month if I ran a brand</h3>
+<h4>What I'd do this month if I ran a brand</h4>
 <p>Write down the questions your buyers actually ask. Their words, not your marketing words. Put each one to each AI at least three times, and jot down who gets named and which pages get cited. Then read those pages, the comparison articles, directories, review sites and profiles, and check they describe you with the same facts your own site does.</p>
 <p>Then do it all again next month. By then, the answers will have moved.</p>
 
 <div class="endcta"><p><b>Don't have time to run the tests?</b> Send me the question your buyers ask, and I'll tell you who AI recommends, free, within 48 hours.</p>
 <a class="cta" href="work-with-us.html">Run my free check</a></div>
 <p class="note">Method: one account per tool, temporary or default chats, 3 to 5 answers per question, run dates as stated. A snapshot of what AI said on those days, not a ranking or a judgement of any brand. Full data: <a href="india-ai-shortlist-2026.html">India's AI Shortlist 2026</a>. Market share: <a href="https://www.idc.com/?p=109944">IDC India Monthly Wearable Device Tracker, 2 March 2026</a>.</p>
+</div></article>
+<p class="why"><b>How it's built:</b> a personal story as the hook, an open question ("is this just a small-brand problem?") that the famous-brand data answers, a fresh reason to keep reading at each heading, and a free next step for readers who'd rather not do the work themselves.</p>
+</section>
 
-<p class="why"><b>How it's built:</b> a personal story as the hook, an open question ("is this just a small-brand problem?") that the famous-brand data answers, a new reason to keep reading at each heading, and a free next step for readers who'd rather not do the work themselves.</p>
-</article>
+<section class="block" id="video-script">
+<div class="blockhead"><span class="num">Sample 3</span><h2>Short video script</h2></div>
+<div class="script">
+<div class="slug">
+<div><b>TITLE</b><span>AI skipped India's biggest wearables brand</span></div>
+<div><b>LENGTH</b><span>40 seconds</span></div>
+<div><b>FORMAT</b><span>Reel, Short, LinkedIn video</span></div>
+<div><b>GOAL</b><span>Free check requests</span></div>
+</div>
+<table class="av">
+<thead><tr><th>Time</th><th>Video</th><th>Audio</th></tr></thead>
+<tbody>
+<tr><td class="time">0:00<em>Hook</em></td><td class="video">Screen recording: typing the question into ChatGPT.<br><span class="ost">AI skipped the #1 brand</span></td><td class="audio">"Ask ChatGPT for the best earbuds under two thousand rupees, and India's biggest wearables brand doesn't make the list."</td></tr>
+<tr><td class="time">0:03</td><td class="video">Four answers scroll past. boAt is missing.<br><span class="ost">4 answers. 0 mentions.</span></td><td class="audio">"boAt led the market last year. Four answers. Not one mention."</td></tr>
+<tr><td class="time">0:07<em>Open loop</em></td><td class="video">Cut to face, close up.</td><td class="audio">"And before you say that's a big-brand problem, it happened to me too."</td></tr>
+<tr><td class="time">0:12</td><td class="video">Screen recording of the calculator answer.<br><span class="ost">3 out of 3</span></td><td class="audio">"I built a payroll app. When I asked Google's AI to recommend one, it didn't pick mine. It didn't pick anyone's. It built its own calculator, right inside the answer. Three times out of three."</td></tr>
+<tr><td class="time">0:19<em>Re-hook</em></td><td class="video">Two different answers, side by side.<br><span class="ost">20 runs, 18 answers</span></td><td class="audio">"But here's what should actually worry you. These answers don't stay put. Across twenty runs of the same four questions, Google's AI gave me eighteen different sets of links."</td></tr>
+<tr><td class="time">0:26<em>Payoff</em></td><td class="video">Hands typing on a phone.<br><span class="ost">3 fresh chats. Count.</span></td><td class="audio">"So one screenshot means nothing. Ask your buyer's question three times, in a fresh chat each time, and count how often you're named."</td></tr>
+<tr><td class="time">0:34<em>CTA</em></td><td class="video">Face to camera.<br><span class="ost">Free check, link in bio</span></td><td class="audio">"Want me to do it for you? Send me the question your buyers ask, and I'll tell you who AI recommends. Free, within 48 hours."</td></tr>
+</tbody>
+</table>
+<p class="shot">Shot notes: natural light, phone at eye level, one take per line. Captions on, for anyone watching without sound.</p>
+</div>
+<p class="why"><b>How it's built:</b> hook, hold, convert. A surprising, specific result in the first three seconds, a question left open so viewers stay, a second hook just past the midpoint, one action they can take tonight, and a single clear offer at the end.</p>
+</section>
 
-<article class="sample" id="video-script">
-<p class="kind">Sample 3 · Short video script, about 40 seconds</p>
-<h2>AI skipped India's biggest wearables brand</h2>
-<ul class="beats">
-<li><span class="t">0 to 3s</span><div><p class="vo">"Ask ChatGPT for the best earbuds under two thousand rupees, and India's biggest wearables brand doesn't make the list."<span class="tag">Hook</span></p><p class="sc">Screen recording, typing the question. On-screen text: "AI skipped the #1 brand"</p></div></li>
-<li><span class="t">3 to 7s</span><div><p class="vo">"boAt led the market last year. Four answers. Not one mention."</p><p class="sc">Four answers scroll past, boAt missing. Text: "4 answers. 0 mentions."</p></div></li>
-<li><span class="t">7 to 12s</span><div><p class="vo">"And before you say that's a big-brand problem, it happened to me too."<span class="tag">Open loop</span></p><p class="sc">Cut to face, close up.</p></div></li>
-<li><span class="t">12 to 19s</span><div><p class="vo">"I built a payroll app. When I asked Google's AI to recommend one, it didn't pick mine. It didn't pick anyone's. It built its own calculator, right inside the answer. Three times out of three."</p><p class="sc">Screen recording of the calculator answer. Text: "3 out of 3"</p></div></li>
-<li><span class="t">19 to 26s</span><div><p class="vo">"But here's what should actually worry you. These answers don't stay put. Across twenty runs of the same four questions, Google's AI gave me eighteen different sets of links."<span class="tag">Re-hook</span></p><p class="sc">Two different answers side by side. Text: "20 runs, 18 answers"</p></div></li>
-<li><span class="t">26 to 34s</span><div><p class="vo">"So one screenshot means nothing. Ask your buyer's question three times, in a fresh chat each time, and count how often you're named."<span class="tag">Payoff</span></p><p class="sc">Hands typing on a phone. Text: "3 fresh chats. Count."</p></div></li>
-<li><span class="t">34 to 40s</span><div><p class="vo">"Want me to do it for you? Send me the question your buyers ask, and I'll tell you who AI recommends. Free, within 48 hours."<span class="tag">CTA</span></p><p class="sc">Face to camera. Text: "Free check, link in bio"</p></div></li>
-</ul>
-<p class="note" style="margin-top:16px">Shot notes: natural light, phone at eye level, one take per beat. Captions on, for anyone watching without sound.</p>
-<p class="why"><b>How it's built:</b> hook, hold, convert. It opens on a surprising, specific result in the first three seconds, leaves a question open so viewers stay, adds a second hook just past the midpoint, gives one action they can take tonight, and ends with a single, clear offer.</p>
-</article>
-
-<p>Want writing like this for your brand? See the <a href="work-with-us.html">ways we work together</a>, or email <a href="mailto:arpitmehtam@gmail.com">arpitmehtam@gmail.com</a>.</p>
+<p class="closing">Want writing like this for your brand? See the <a href="work-with-us.html">ways we work together</a>, or email <a href="mailto:arpitmehtam@gmail.com">arpitmehtam@gmail.com</a>.</p>
 </main>
 <footer>Arpit Sharma, an engineer who writes · TheParmaWay · Amb, Himachal Pradesh</footer>
 </body>
