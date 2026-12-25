@@ -34,7 +34,12 @@ h1{font-size:clamp(38px,6vw,60px);font-weight:800;margin:18px 0 14px}
 .toc a{display:inline-block;background:var(--sheet);border:1px solid var(--rule);border-radius:99px;padding:6px 16px;font-family:var(--display);font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
 .sample{background:var(--sheet);border:1px solid var(--rule);border-radius:18px;padding:34px clamp(20px,4vw,44px);margin-bottom:34px}
 .kind{font-family:var(--display);font-weight:700;font-size:14px;color:var(--gulal);margin:0 0 6px}
-.brief{font-size:16px;color:var(--ink2);border-left:3px solid var(--soft);padding-left:14px;margin:0 0 26px}
+.brief{font-size:16px;color:var(--ink2);background:var(--paper);border-radius:12px;padding:14px 18px;margin:0 0 26px;max-width:none}
+.brief dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0}
+.brief dt{font-family:var(--display);font-weight:700;color:var(--ink);font-size:14px}
+.brief dd{margin:0}
+@media (max-width:600px){.brief dl{grid-template-columns:1fr}.brief dd{margin-bottom:6px}}
+
 .sample h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:12px}
 .sample h3{font-size:22px;font-weight:700;margin:26px 0 8px}
 .sample p{margin:0 0 14px;max-width:66ch}
@@ -53,12 +58,7 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 48px;font-size:16px;color:va
 </head>
 <body>
 <header class="top"><div class="in">
-<a class="home" href="index.html">Arpit Sharma, an engineer who writes</a>
-<h1>Writing samples</h1>
-<p>Three pieces written the way I write for clients: a website service page, a blog post and a short video script. Each one is about my own work, so every fact in it can be checked against my published data.</p>
-</div></header>
-
-<main class="wrap">
+<a class="home" href="i<main class="wrap">
 <ul class="toc">
 <li><a href="#service-page">Service page</a></li>
 <li><a href="#blog-post">Blog post</a></li>
@@ -67,73 +67,103 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 48px;font-size:16px;color:va
 
 <article class="sample" id="service-page">
 <p class="kind">Sample 1 · Website service page</p>
-<p class="brief">Brief: a page that explains one service to a busy founder, says who it's for, and ends with one clear next step.</p>
-<h2>Find out if AI recommends you, before your buyer asks it</h2>
-<p class="lede">Your buyers now ask ChatGPT and Google's AI who to choose. The AI Shortlist Check shows whether you're named, who is named instead, and which pages the AI read before it decided.</p>
+<div class="brief"><dl>
+<dt>Reader</dt><dd>A founder or marketing head of an Indian brand who has heard buyers now ask ChatGPT who to choose.</dd>
+<dt>Their worry</dt><dd>"Is a competitor being recommended and not us?" They've tried one search and don't trust one screenshot.</dd>
+<dt>What they need first</dt><dd>A quick way to check, and why one answer isn't enough.</dd>
+<dt>Next step</dt><dd>Send the question their buyers ask.</dd>
+<dt>Evidence</dt><dd>India's AI Shortlist 2026 (runs on 18 Nov, 3 to 11 Dec and 17 Dec 2026).</dd>
+</dl></div>
+<h2>Ask ChatGPT who to buy from. Then ask it again.</h2>
+<p class="lede">Your buyers are asking AI which brand to choose. One answer tells you very little, because the answers change. The AI Shortlist Check shows how often you're named, who is named instead, and which pages the AI read before it decided.</p>
+
+<h3>Why one answer isn't enough</h3>
+<p>In November I asked Google AI Mode 10 buying questions, 5 times each. Only 4 of the 10 gave the same answer every time. A screenshot shows one moment. What matters is whether you're the name AI comes back to.</p>
 
 <h3>What you get</h3>
 <ul>
-<li>Your buyers' real questions, asked in ChatGPT and Google AI Mode, 3 times each</li>
-<li>Who gets named, how often and in what order</li>
-<li>The pages each AI cited, and whether they mention you</li>
-<li>3 fixes, in order of impact</li>
+<li>The questions your buyers ask, run in ChatGPT and Google AI Mode, 3 times each</li>
+<li>How often you're named, and who is named instead</li>
+<li>The pages each AI cited, and whether they describe you</li>
+<li>3 fixes, starting with the one most likely to move the answer</li>
 </ul>
 
-<h3>Why 3 times, not once</h3>
-<p>One answer is a screenshot, not a pattern. In November I asked Google AI Mode 10 buying questions, 5 times each. Only 4 of the 10 gave the same answer every time. So we count how often you're named, not whether you appeared once.</p>
-
-<h3>Who it's for</h3>
-<p>Founders and marketing heads of Indian brands who want to know where they stand before a competitor finds out first. In December, 118 brands were named across 60 answers in 15 categories, and only 70 made the shortlist by appearing in at least 3 of 4 answers.</p>
+<h3>Why the pages matter</h3>
+<p>Each AI reads different pages. About 48% of Google AI Mode's links were pages already in Google's top 10. For ChatGPT it was about 4.5%. So ranking on Google helps with one tool and does far less for the other. The check shows you which pages each one actually uses for your category.</p>
 
 <h3>How it works</h3>
 <ol>
-<li>Send the question your buyers ask, in their words.</li>
+<li>Send me the question your buyers ask, in their words.</li>
 <li>I run it in ChatGPT and Google's AI and log every answer.</li>
-<li>You get one page with the results and the fixes.</li>
+<li>Within 48 hours you get who was named, free.</li>
 </ol>
 <a class="cta" href="work-with-us.html">Send me your buyers' question</a>
 </article>
 
 <article class="sample" id="blog-post">
-<p class="kind">Sample 2 · Blog post, about 550 words</p>
-<p class="brief">Brief: turn a data report into a post a founder reads to the end, with one idea per section and a practical close.</p>
-<h2>118 brands, 60 AI answers: what decides who gets named</h2>
-<p class="lede">I asked ChatGPT and Google's AI the same buying questions Indian customers ask. Being big was not enough to get named.</p>
+<p class="kind">Sample 2 · Blog post, about 600 words</p>
+<div class="brief"><dl>
+<dt>Reader</dt><dd>A founder who assumes a well-known brand will be recommended by AI.</dd>
+<dt>Their question</dt><dd>"Does AI just pick the biggest names?"</dd>
+<dt>What they should understand</dt><dd>Fame doesn't guarantee a place; answers move; each AI reads different pages.</dd>
+<dt>Next step</dt><dd>Run their own buyers' questions 3 times and check the pages AI cites.</dd>
+<dt>Evidence</dt><dd>India's AI Shortlist 2026 (60 answers, 15 categories, November and December reruns); IDC on boAt's 2025 market share.</dd>
+</dl></div>
+<h2>Being famous doesn't get you recommended by AI</h2>
+<p class="lede">boAt led India's wearables market in 2025, with a 29.2% share by IDC's count. When I asked ChatGPT and Google's AI for the best wireless earbuds under Rs 2,000 in India, it wasn't named once in 4 answers.</p>
 
-<p>In December I asked both tools "best ___ in India" for 15 categories, 4 answers per category, between 3 and 11 December. Across 60 answers, 118 brands were named. Only 70 of them came up in at least 3 of the 4 answers. That's the shortlist that matters, because a buyer who asks twice will see the same names again.</p>
+<p>Noise, OnePlus, Realme and CMF were named instead. The AI clearly knew boAt: it appeared in 2 of 4 answers for smartwatches. It just didn't connect boAt to that question.</p>
+<p>That's the main thing my December tests showed. Being known is not the same as being chosen.</p>
 
-<h3>Fame didn't guarantee a place</h3>
-<p>boAt, one of India's best-known audio brands, was named in 0 of 4 answers for "best wireless earbuds under Rs 2,000 in India". Noise, OnePlus, Realme and CMF were named instead. boAt did appear in 2 of 4 smartwatch answers, so the AI knew the brand. It just didn't connect it to that question.</p>
-<p>My own payroll app, PayEdd, was named in 0 of 46 answers across four AI tools. For "simple payroll app for a small shop in India", Google AI Mode recommended no app at all in 3 of 3 runs. It built its own payroll calculator inside the answer.</p>
+<h3>What I tested</h3>
+<p>Between 3 and 11 December I asked ChatGPT and Google AI Mode "best ___ in India" for 15 categories, 4 answers per category. Across 60 answers, 118 brands were named. Only 70 came up in at least 3 of the 4 answers. That's the real shortlist: the names a buyer sees again when they ask twice.</p>
+
+<h3>Big brands slipped, and so did mine</h3>
+<p>Ola Electric was named in 3 of 4 electric scooter answers. Bajaj Chetak, TVS, Ather and Vida were named in all 4.</p>
+<p>My own payroll app, PayEdd, was named in 0 of 46 answers across ChatGPT, Gemini, Perplexity and Google AI Mode. For "simple payroll app for a small shop in India", Google AI Mode didn't recommend any app in 3 of 3 runs. It built its own payroll calculator inside the answer.</p>
 
 <h3>The answers move</h3>
-<p>On 18 November I asked Google AI Mode 4 buying questions, 5 times each, and got the same answer every run. On 17 December I asked the same 4 again. Twenty runs gave 18 different sets of links. Nine sites still showed up in every single run, including Zoho, Bigin and HubSpot for CRM. Two course providers that were named in every November run weren't named once in December.</p>
+<p>On 18 November I asked Google AI Mode 4 buying questions, 5 times each, and every run gave the same answer. On 17 December I asked the same 4 again with the same setup. Twenty runs gave 18 different sets of links.</p>
+<p>Nine sites still showed up in every run in both months, including Zoho, Bigin and HubSpot for CRM. Two course providers that AI Mode named in every November run weren't named once in December.</p>
 
 <h3>Each AI reads different pages</h3>
-<p>About 48% of Google AI Mode's links were pages already in Google's top 10. For ChatGPT it was about 4.5%. Ranking on Google helps with Google's AI. It does far less for ChatGPT, which leaned on brand pages, profiles and articles elsewhere.</p>
+<p>About 48% of Google AI Mode's links were pages already in Google's top 10. For ChatGPT it was about 4.5%. If you rank well on Google, that helps with Google's AI. It does far less for ChatGPT, which leaned on brand pages, profiles and articles elsewhere.</p>
 
-<h3>What to do this month</h3>
+<h3>What to check this month</h3>
 <ol>
 <li>Write down 5 to 10 questions your buyers actually ask, in their words.</li>
-<li>Ask each AI tool every question at least 3 times, and note who is named.</li>
-<li>Find the pages the AI cites for your category, and check they describe you with the same facts as your own site.</li>
+<li>Ask each AI tool every question at least 3 times. Note who is named and which pages are cited.</li>
+<li>Find the pages AI cites for your category, such as comparison articles, directories, review sites and profiles. Check they describe you with the same facts as your own site.</li>
 <li>Check again next month. The answers move.</li>
 </ol>
-<p class="note">Method: one account per tool, temporary or default chats, run dates as stated. A snapshot of what AI said on those days, not a ranking or a judgement of any brand. Full data: <a href="india-ai-shortlist-2026.html">India's AI Shortlist 2026</a>.</p>
+<p class="note">Method: one account per tool, temporary or default chats, 3 to 5 answers per question, run dates as stated. A snapshot of what AI said on those days, not a ranking or a judgement of any brand. Full data: <a href="india-ai-shortlist-2026.html">India's AI Shortlist 2026</a>. Market share: <a href="https://www.idc.com/?p=109944">IDC India Monthly Wearable Device Tracker, 2 March 2026</a>.</p>
 </article>
 
 <article class="sample" id="video-script">
 <p class="kind">Sample 3 · Short video script, 40 seconds</p>
-<p class="brief">Brief: one idea, said to camera, that a viewer can act on today. Shot on a phone, no editing tricks needed.</p>
+<div class="brief"><dl>
+<dt>Reader</dt><dd>A business owner scrolling on their phone who once checked ChatGPT and felt reassured, or worried.</dd>
+<dt>What they need first</dt><dd>Permission to doubt that one answer.</dd>
+<dt>What they should understand</dt><dd>Answers change, so count how often you're named.</dd>
+<dt>Next step</dt><dd>Ask their buyer's question 3 times tonight and count.</dd>
+<dt>Evidence</dt><dd>Google AI Mode reruns, 18 Nov and 17 Dec 2026.</dd>
+</dl></div>
 <h2>Ask AI three times</h2>
 <table class="script">
 <thead><tr><th>Time</th><th>What you say</th><th>On screen</th></tr></thead>
 <tbody>
 <tr><td>0 to 4s</td><td>"Did ChatGPT recommend your business? Ask it again."</td><td>Face to camera. Text: "Ask again."</td></tr>
-<tr><td>4 to 12s</td><td>"I asked Google's AI 4 buying questions, 5 times each. Twenty runs gave me 18 different sets of links."</td><td>Screen recording of two different answers side by side. Text: "20 runs, 18 answers"</td></tr>
-<tr><td>12 to 22s</td><td>"So one screenshot proves nothing. What matters is how often you're named."</td><td>Back to camera. Text: "Count, don't screenshot"</td></tr>
+<tr><td>4 to 12s</td><td>"In December I asked Google's AI 4 buying questions, 5 times each. Twenty runs gave 18 different sets of links."</td><td>Two different answers side by side. Text: "20 runs, 18 answers"</td></tr>
+<tr><td>12 to 22s</td><td>"So one answer proves very little. What matters is how often you're named."</td><td>Back to camera. Text: "Count, don't screenshot"</td></tr>
 <tr><td>22 to 34s</td><td>"Try it tonight. Ask your buyer's question three times, in a new chat each time, and count how often you show up."</td><td>Hands typing on a phone. Text: "3 new chats, same question"</td></tr>
-<tr><td>34 to 40s</td><td>"If it's less than two out of three, you're not on the shortlist yet."</td><td>Face to camera. Text: "Under 2 of 3? Not on the list yet."</td></tr>
+<tr><td>34 to 40s</td><td>"Named every time? Good. Named once, or not at all? That's worth fixing."</td><td>Face to camera. Text: "Once or never? Worth fixing."</td></tr>
+</tbody>
+</table>
+<p class="note" style="margin-top:16px">Shot notes: natural light, phone at eye level, one take per line. Captions on, for anyone watching without sound.</p>
+</article>
+
+<p>Want writing like this for your brand? See the <a href="work-with-us.html">ways we work together</a>, or email <a href="mailto:arpitmehtam@gmail.com">arpitmehtam@gmail.com</a>.</p>
+ list yet."</td></tr>
 </tbody>
 </table>
 <p class="note" style="margin-top:16px">Shot notes: natural light, phone at eye level, one take per line. Captions on, for anyone watching without sound.</p>
