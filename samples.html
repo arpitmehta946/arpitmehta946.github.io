@@ -209,6 +209,16 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 .closing{font-size:20px;margin-bottom:24px}
 @media (max-width:760px){.cards{grid-template-columns:1fr}.slug{grid-template-columns:1fr 1fr}.slug div:nth-child(2){border-right:0}
  table.av, .av tbody, .av tr, .av td{display:block;width:auto}.av thead{display:none}.av tr{border-bottom:1px solid var(--rule)}.av td{border:0;padding:10px 18px}.av td.time{padding-top:18px}.av td.video{width:auto}}
+.proof{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px;max-width:820px;width:100%}
+.proof .card{background:var(--sheet)}
+.proof .before{font-family:var(--display);font-size:15px;color:var(--ink2)}
+.proof .after{font-family:var(--display);font-weight:700;font-size:28px;color:var(--ink);line-height:1.1;margin:4px 0 6px}
+.proof .after b{color:var(--gulal);display:inline;font-size:inherit;font-weight:inherit;margin:0;font-family:inherit}
+.proof p{margin:0;font-size:16px;color:var(--ink2)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0;display:grid;gap:12px;max-width:72ch}
+.steps li{counter-increment:s;position:relative;padding-left:44px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--gulal);font-family:var(--display);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+@media (max-width:720px){.proof{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
 </head>
@@ -218,6 +228,8 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 <h1>Writing samples</h1>
 <p>Landing pages, blog posts, scripts, social posts, carousels, content calendars, newsletters, case studies, press releases, audits, About pages and product descriptions, each written to do one job: get the right reader to take the next step. They're about my own work, so every number in them can be checked.</p>
 <ul class="toc">
+<li><a href="#results">Results</a></li>
+<li><a href="#how-i-work">How I work</a></li>
 <li><a href="#landing-page">Landing page</a></li>
 <li><a href="#blog-post">Blog post</a></li>
 <li><a href="#video-script">Video script</a></li>
@@ -235,6 +247,29 @@ footer{max-width:1040px;margin:0 auto;padding:0 20px 56px;font-size:16px;color:v
 </div></header>
 
 <main class="wrap">
+
+<section class="block" id="results">
+<div class="blockhead"><span class="num">Proof</span><h2>What this writing did for my own LinkedIn</h2></div>
+<p class="why" style="margin-top:0">On 22 October 2026 my LinkedIn had no recent posts and nobody saw it. I started posting regularly, with the same process I use for clients: real stories, real numbers, one clear idea per post. Every figure below is from LinkedIn's own analytics.</p>
+<div class="proof">
+<div class="card"><div class="before">Followers: 872 on 22 Oct</div><div class="after"><b>1,069</b> on 27 Dec</div><p>+23% in about 9 weeks, roughly 10% a month.</p></div>
+<div class="card"><div class="before">Post impressions: 0 in the week of 22 Oct</div><div class="after"><b>7,732</b> in 90 days</div><p>Reach went from nothing to steady weekly views.</p></div>
+<div class="card"><div class="before">Best post before: 213 impressions</div><div class="after"><b>1,010</b> impressions, 27 comments</div><p>A personal story about AI mixing me up with another Arpit Sharma.</p></div>
+<div class="card"><div class="before">AI tools that described me correctly: 1 of 3 tested</div><div class="after"><b>4 of 4</b> tested, 3 of 3 runs</div><p>ChatGPT, Gemini, Perplexity and Google's AI Mode, checked on 16 and 18 Nov 2026.</p></div>
+</div>
+<p class="why">This is one account, mine. I don't promise followers or leads to anyone. What I can promise is the process behind these numbers, and that you approve every word before it goes out.</p>
+</section>
+
+<section class="block" id="how-i-work">
+<div class="blockhead"><span class="num">How I work</span><h2>You see the work before you decide</h2></div>
+<ol class="steps">
+<li><b>A free first piece.</b> A rewritten headline, the three changes I'd make to your resume, or one post in your voice. Yours to keep, whatever you decide.</li>
+<li><b>A short call.</b> 30 minutes on your work, your goals and who you want to reach.</li>
+<li><b>One clear price.</b> No packages to decode. You know the number before any work starts.</li>
+<li><b>You approve everything.</b> Nothing is posted or sent without your yes. Your passwords stay with you.</li>
+</ol>
+<p class="why">Questions first? Message me on <a href="https://www.linkedin.com/in/arpitsharmaoff/">LinkedIn</a>.</p>
+</section>
 
 <section class="block" id="landing-page">
 <div class="blockhead"><span class="num">Sample 1</span><h2>Landing page</h2></div>
